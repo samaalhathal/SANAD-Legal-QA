@@ -27,17 +27,24 @@ The final system uses hybrid article retrieval. Dense semantic representations a
 
 AraBART was adapted to the legal domain using verified Arabic legal question-answer data. AraT5 was used in the question-generation stage. The repository also provides the main implementation and research notebooks when available in the corresponding folders.
 
+## Trained Models
+
+The trained and domain-adapted models used in the project are hosted on Hugging Face:
+
+- **AraBART-Legal-QA** — AraBART adapted for Arabic legal answer generation: [Hugging Face model](https://huggingface.co/samafahaad/AraBART-Legal-QA)
+- **AraT5-Legal-Expert-QG** — AraT5 used for Arabic legal question generation: [Hugging Face model](https://huggingface.co/samafahaad/AraT5-Legal-Expert-QG)
+
 ## Repository Structure
 
 ```text
 data/
-  amr_graphs/              AMR graph resources for CSL and LL
-  question_answer_data/    Gold and Silver QA data
-  legal_review/            Annotation and legal-review resources
-prompts/                   Prompts used during data creation
-documentation/             Annotation guidance and related documentation
-examples/                  Examples of the data and annotation format
-README.md                  Project description and resource guide
+ amr_graphs/ AMR graph resources for CSL and LL
+ question_answer_data/ Gold and Silver QA data
+ legal_review/ Annotation and legal-review resources
+prompts/ Prompts used during data creation
+documentation/ Annotation guidance and related documentation
+examples/ Examples of the data and annotation format
+README.md Project description and resource guide
 ```
 
 ## Research Use

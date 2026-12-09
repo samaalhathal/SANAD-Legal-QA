@@ -1,56 +1,90 @@
-# SANAD-Legal-QA
+# SANAD Legal — Arabic legal resources and question answering
 
-Resources and implementation materials for **SANAD Legal**, a research prototype for Arabic legal question answering over selected Saudi laws.
+Research resources for selected Saudi laws, developed for the thesis *Developing Arabic Legal Resources and a Question-Answering System for Saudi Laws (SanadLegal) Using AMR and Deep Learning*.
 
-## Overview
+[Browse data](data/) · [Prompts](prompts/) · [Documentation](documentation/) · [Examples](examples/) · [Trained models](#trained-models) · [Download all files](https://github.com/samaalhathal/SANAD-Legal-QA/archive/refs/heads/main.zip)
 
-This repository accompanies the study **Developing Arabic Legal Resources and a Question-Answering System for Saudi Laws (SanadLegal) Using AMR and Deep Learning**. The project focuses on building reviewed Arabic legal resources and examining how they can support retrieval and answer generation for Saudi legal provisions.
+## Study scope
 
-The study covers the complete Saudi Civil Service Law (CSL), consisting of 43 articles, and 148 articles from the first eight chapters of the Saudi Labor Law (LL). The legal provisions are represented using Abstract Meaning Representation (AMR)-based semantic graphs. The graphs describe important concepts and relations in the provisions, including participants, actions, conditions, and exceptions.
+The study covers the complete Civil Service Law (CSL), with 43 articles, and the first eight chapters of the Labor Law (LL), with 148 articles. Its resources include annotated datasets, AMR-based legal semantic graphs, and Arabic question–answer data.
 
-## Data and Resources
+The Gold and Silver labels reflect different levels of direct human supervision during resource construction. The Gold annotation archive contains expert annotations for CSL. The Silver annotation archive contains LLM annotations for LL; the two archives do not represent the same annotation or review process.
 
-The repository contains:
+## Resource catalog
 
-- AMR graph files for the selected CSL and LL provisions.
-- Gold and Silver question-answer data used for development and evaluation.
-- Compressed datasets containing the original annotation resources.
-- A legal-expert annotation guide and an example of the annotation format.
-- The prompt used to create the Arabic legal questions.
-- A sample legal review file for selected system outputs.
+Each original resource has one location below. Original filenames and file contents are preserved.
 
-The Gold data were prepared with direct legal review for the CSL collection. The Silver data were prepared for the LL collection with a different level of supervision and were evaluated separately. The two collections should therefore not be treated as identical datasets.
+| Resource | Contents | Browse | Download |
+|---|---|---|---|
+| Gold annotations | CSL annotations by experts | [Folder](data/annotations/) | [ZIP](data/annotations/Gold%20Dataset%20Civil_Service%20%28annotations%20by%20experts%29.zip?raw=true) |
+| Silver annotations | LL annotations by an LLM | [Folder](data/annotations/) | [ZIP](data/annotations/Silver%20Dataset%20Labor%20Law%20%28annotations%20by%20LLM%29.zip?raw=true) |
+| CSL AMR graphs | AMR-based semantic graphs for CSL | [JSON](data/amr_graphs/CSL_AMR_graphs_v5.json) | [JSON](data/amr_graphs/CSL_AMR_graphs_v5.json?raw=true) |
+| LL AMR graphs | AMR-based semantic graphs for the covered LL articles | [JSON](data/amr_graphs/LL_AMR_graphs_v5.json) | [JSON](data/amr_graphs/LL_AMR_graphs_v5.json?raw=true) |
+| Gold question–answer data | Complete CSV; 275 question–answer rows | [CSV](data/question_answer_data/gold_qa_COMPLETE.csv) | [CSV](data/question_answer_data/gold_qa_COMPLETE.csv?raw=true) |
+| Silver question–answer data | Complete CSV; 1,105 question–answer rows | [CSV](data/question_answer_data/silver_qa_COMPLETE.csv) | [CSV](data/question_answer_data/silver_qa_COMPLETE.csv?raw=true) |
+| Legal-review workbook | Lawyer comments and answer-generation training data | [Folder](data/legal_review/) | [XLSX](data/legal_review/Lawyer%20comments-%20training%20data%20of%20answer%20generation.xlsx?raw=true) |
+| Question-generation prompt | Original prompt document used to create legal questions | [Folder](prompts/) | [DOCX](prompts/The%20Prompt%20Used%20to%20Create%20Legal%20Questions.docx?raw=true) |
+| Expert lawyer guide | Arabic guide for the Saudi legal representation project | [PDF](documentation/دليل_المحامي_الخبير_لمشروع_تمثيل_القانون_السعودي.pdf) | [PDF](documentation/دليل_المحامي_الخبير_لمشروع_تمثيل_القانون_السعودي.pdf?raw=true) |
+| Execution example | Original example workbook | [Folder](examples/) | [XLSX](examples/مثال_التنفيذ.xlsx?raw=true) |
 
-## Retrieval and Answer Generation
-
-The final system uses hybrid article retrieval. Dense semantic representations are produced with CAMeLBERT-mix and indexed using FAISS. The retrieval score combines embedding similarity, keyword matching, and approximate stem matching. The selected legal article is then used as the source context for answer generation.
-
-AraBART was adapted to the legal domain using verified Arabic legal question-answer data. AraT5 was used in the question-generation stage. The repository also provides the main implementation and research notebooks when available in the corresponding folders.
-
-## Trained Models
-
-The trained and domain-adapted models used in the project are hosted on Hugging Face:
-
-- **AraBART-Legal-QA** — AraBART adapted for Arabic legal answer generation: [Hugging Face model](https://huggingface.co/samafahaad/AraBART-Legal-QA)
-- **AraT5-Legal-Expert-QG** — AraT5 used for Arabic legal question generation: [Hugging Face model](https://huggingface.co/samafahaad/AraT5-Legal-Expert-QG)
-
-## Repository Structure
+Row counts exclude the CSV header. Both QA files use these columns:
 
 ```text
-data/
- amr_graphs/ AMR graph resources for CSL and LL
- question_answer_data/ Gold and Silver QA data
- legal_review/ Annotation and legal-review resources
-prompts/ Prompts used during data creation
-documentation/ Annotation guidance and related documentation
-examples/ Examples of the data and annotation format
-README.md Project description and resource guide
+article_id, article_no, regulation_name, article_text, question, answer
 ```
 
-## Research Use
+## Trained models
 
-The files are provided to support research on Arabic legal NLP, AMR-based legal representation, hybrid retrieval, and legal question answering. Please cite the related thesis when using these resources in academic work.
+The model weights are hosted on Hugging Face rather than duplicated in this repository.
 
-## Important Note
+| Task | Public model |
+|---|---|
+| Answer generation | [samafahaad/AraBART-Legal-QA](https://huggingface.co/samafahaad/AraBART-Legal-QA) |
+| Question generation | [samafahaad/AraT5-Legal-Expert-QG](https://huggingface.co/samafahaad/AraT5-Legal-Expert-QG) |
 
-SANAD Legal is a research prototype and is not a substitute for official legal sources, professional legal advice, or an official interpretation of Saudi law. Users should consult the current official versions of the relevant laws and qualified legal professionals.
+Open each model page for its model files and available documentation.
+
+## System described in the study
+
+SANAD Legal uses article-level hybrid retrieval. It combines CAMeLBERT-mix embeddings indexed with FAISS, keyword matching, and approximate stem matching. AraBART generates an answer from the highest-ranked legal article, while AraT5 supports question generation.
+
+This repository contains the research resources listed above. It does not currently contain the system implementation code or training notebooks.
+
+## Repository structure
+
+```text
+SANAD-Legal-QA/
+├── README.md
+├── data/
+│   ├── README.md
+│   ├── amr_graphs/
+│   │   ├── README.md
+│   │   ├── CSL_AMR_graphs_v5.json
+│   │   └── LL_AMR_graphs_v5.json
+│   ├── annotations/
+│   │   ├── README.md
+│   │   ├── Gold Dataset Civil_Service (annotations by experts).zip
+│   │   └── Silver Dataset Labor Law (annotations by LLM).zip
+│   ├── legal_review/
+│   │   ├── README.md
+│   │   └── Lawyer comments- training data of answer generation.xlsx
+│   └── question_answer_data/
+│       ├── README.md
+│       ├── gold_qa_COMPLETE.csv
+│       └── silver_qa_COMPLETE.csv
+├── documentation/
+│   ├── README.md
+│   └── دليل_المحامي_الخبير_لمشروع_تمثيل_القانون_السعودي.pdf
+├── examples/
+│   ├── README.md
+│   └── مثال_التنفيذ.xlsx
+└── prompts/
+    ├── README.md
+    └── The Prompt Used to Create Legal Questions.docx
+```
+
+## Access and use
+
+Use the catalog to browse individual resources or download the original files. For the entire repository, use the download link above or GitHub's **Code → Download ZIP**. Extract the annotation ZIP archives locally before opening their contents. Download Word and Excel files to open them in a compatible application.
+
+The resources and system are intended for research and education. They are not legal advice or a substitute for checking the applicable law and official sources.

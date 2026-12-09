@@ -1,4 +1,4 @@
-# SANAD Legal — Arabic legal resources and question answering
+# SANAD Legal - Arabic legal resources and question answering
 
 Research resources for selected Saudi laws, developed for the thesis *Developing Arabic Legal Resources and a Question-Answering System for Saudi Laws (SanadLegal) Using AMR and Deep Learning*.
 

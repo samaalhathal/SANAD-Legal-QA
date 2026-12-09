@@ -1,0 +1,2449 @@
+{
+  "dataset": "نظام_العمل_السعودي",
+  "version": "2.0_FINAL",
+  "description": "ملف موحد شامل لجميع مواد نظام العمل السعودي 1-148 بتمثيل AMR - Penman Notation",
+  "total_articles": 148,
+  "articles": [
+    {
+      "article_id"     : "1_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article1_LL",
+          "applies_to": "article1_LL",
+          "node_map": "n1=يسمى | n2=هذا النظام | n3=نظام العمل",
+          "amr_code": "(n1 / يسمى\n  :ARG1 (n2 / \"هذا النظام\")\n  :ARG2 (n3 / \"نظام العمل\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "2_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article2_LL",
+          "applies_to": "article2_LL",
+          "node_map": "n1=يقصد | n2=الألفاظ والعبارات | n3=سياق النص | n4=وزارة العمل | n5=وزير العمل | n6=مكتب العمل | n7=شخص طبيعي | n8=شخص اعتباري | n9=صاحب العمل | n10=العامل | n11=الحدث | n12=العمل | n13=العمل المؤقت | n14=العمل العرضي | n15=العمل لبعض الوقت | n16=الأجر الأساسي | n17=الأجر الفعلي",
+          "amr_code": "(n1 / يقصد\n   :ARG1 (n2 / \"الألفاظ والعبارات الآتية\")\n   :condition (n3 / \"ما لم يقتض السياق خلاف ذلك\")\n   :ARG2 (n0 / and\n      :op1 (n4 / \"وزارة العمل\" :domain (n4a / وزارة))\n      :op2 (n5 / \"وزير العمل\" :domain (n5a / وزير))\n      :op3 (n6 / \"جهة إدارية\"\n               :mod (n6a / \"منوط بها شؤون العمل\")\n               :location (n6b / \"نطاق مكاني\" :defined-by (n6c / \"قرار الوزير\"))\n               :domain (n6d / مكتب_العمل))\n      :op4 (n9 / \"صاحب العمل\"\n               :definition (n99 / or :op1 (n7 / \"شخص طبيعي\") :op2 (n8 / \"شخص اعتباري\"))\n               :ARG0-of (sh1 / تشغيل\n                           :ARG1 (n10 / العامل)\n                           :cost (n15a / أجر)))\n      :op5 (n10a / العامل\n               :ARG0-of (w1 / عمل\n                           :beneficiary n9\n                           :manner (n98 / and :op1 (n98a / إدارة) :op2 (n98b / إشراف))))\n      :op6 (n11 / الحدث\n               :age (n97 / and :op1 (n97a / \"15 فأكثر\") :op2 (n97b / \"أقل من 18\")))\n      :op7 (n12 / العمل\n               :definition (n12a / \"جهد مبذول\")\n               :purpose (n12b / \"تنفيذ عقد عمل\")\n               :mod (n96 / or :op1 (n96a / عضلي) :op2 (n96b / ذهني)))\n      :op8 (n13 / \"العمل المؤقت\"\n               :duration (n13a / \"90 يوماً فأقل\")\n               :mod (n95 / or :op1 (n95a / \"طبيعة محددة\") :op2 (n95b / \"ينتهي بانتهاء العمل\")))\n      :op9 (n14 / \"العمل العرضي\"\n               :duration (n14a / \"90 يوماً فأقل\")\n               :condition (n14b / \"خارج النشاط المعتاد لصاحب العمل\"))\n      :op10 (n15 / \"العمل لبعض الوقت\"\n                :duration (n15b / \"أقل من نصف ساعات العمل المعتادة\"))\n      :op11 (n16 / \"الأجر الأساسي\"\n                :mod (n16a / \"بموجب عقد\")\n                :include (n16b / \"علاوات دورية\"))\n      :op12 (n17 / \"الأجر الفعلي\"\n                :definition (n17a / \"مجموع الأجر الأساسي والزيادات والبدلات والمنح\"))\n      :op13 (n18 / المنشأة\n                :definition (n18a / \"مشروع يديره شخص\"))\n      :op14 (n19 / الشهر\n                :value (n19a / \"ثلاثون يوماً\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "3_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article3_LL",
+          "applies_to": "article3_LL",
+          "node_map": "n1=حق | n2=المواطن | n3=العمل | n4=ممارسة | n4a=لا يجوز | n5=شخص | n5a=غير المواطن | n6=توافر الشروط | n6a=المنصوص عليها في النظام | n7=متساوون",
+          "amr_code": "(n1 / \"حق\"\n   :domain (n3 / \"العمل\")\n   :possessor (n2 / \"المواطن\" \n                 :mod (n7 / \"متساوون\"))\n   :topic (n4 / \"ممارسة\"\n               :ARG0 (n5 / \"شخص\" :mod (n5a / \"غير المواطن\"))\n               :mod (n4a / \"لا يجوز\")\n               :condition (n6 / \"توافر الشروط\" \n                             :mod (n6a / \"المنصوص عليها في النظام\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "4_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article4_LL",
+          "applies_to": "article4_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=العامل | n4=الالتزام | n5=أحكام الشريعة الإسلامية | n6=تطبيق | n7=أحكام هذا النظام",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n4 / الالتزام\n            :ARG0 (n2a / and \n                     :op1 (n2 / \"صاحب العمل\") \n                     :op2 (n3 / العامل))\n            :ARG1 (n5 / \"أحكام الشريعة الإسلامية\"))\n   :time (n6 / تطبيق\n            :ARG1 (n7 / \"أحكام هذا النظام\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "5_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article5_LL",
+          "applies_to": "article5_LL",
+          "node_map": "n1=تسري | n2=أحكام هذا النظام | n3=فئات الخضوع | n4=عقد | n5=عمال حكومة | n6=مؤسسات خيرية | n7=منشآت زراعية | n8=عقود تأهيل | n9=عاملين لبعض الوقت",
+          "amr_code": "(n1 / \"تسري\"\n   :ARG1 (n2 / \"أحكام هذا النظام\")\n   :ARG2 (n3 / and\n      :op1 (n4 / \"عقد عمل بتبعية وأجر\")\n      :op2 (n5 / \"عمال\" :possessor (n5a / and :op1 (n5c / \"حكومة\") :op2 (n5d / \"هيئات عامة\"))\n               :include (n5b / and :op1 (n5e / \"مراعي\") :op2 (n5f / \"زراعة\")))\n      :op3 (n6 / \"عمال\" :possessor (n6a / \"مؤسسات خيرية\"))\n      :op4 (n7 / \"عمال\" :location (n7a / \"منشآت زراعية ورعوية\")\n               :condition (n7b / more-than :quant 10 :inclusive t))\n      :op5 (n10 / \"عمال\" :location (n10a / \"منشآت تصنيع منتجات زراعية\"))\n      :op6 (n11 / \"عمال\" :ARG0-of (n11a / \"تشغيل وإصلاح\" \n                                     :ARG1 (n11b / \"آلات ميكانيكية زراعية\") \n                                     :mod (n11c / \"بصفة دائمة\")))\n      :op7 (n8 / \"عقود\" :topic (n8a / and :op1 (n8c / \"تأهيل\") :op2 (n8d / \"تدريب\"))\n               :beneficiary (n8b / \"شخص\" :mod (n8e / \"غير عامل لدى صاحب العمل\")))\n      :op8 (n9 / \"عاملين لبعض الوقت\"\n               :scope (n9a / and :op1 (n9b / \"سلامة وصحة مهنية\") \n                                :op2 (n9c / \"إصابات عمل\") \n                                :op3 (n9d / \"ما يقرره الوزير\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "6_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article6_LL",
+          "applies_to": "article6_LL",
+          "node_map": "n1=تسري | n2=الأحكام | n3=فئات العمال | n3a=العامل العرضي | n3b=العامل الموسمي | n3c=العامل المؤقت",
+          "amr_code": "(n1 / \"تسري\"\n   :ARG1 (n2 / \"الأحكام\"\n            :mod (n4 / and\n                    :op1 (n4a / \"الواجبات\")\n                    :op2 (n4b / \"قواعد التأديب\")\n                    :op3 (n4c / \"الحد الأقصى لساعات العمل\")\n                    :op4 (n4d / \"فترات الراحة اليومية\")\n                    :op5 (n4e / \"الراحة الأسبوعية\")\n                    :op6 (n4f / \"التشغيل الإضافي\")\n                    :op7 (n4g / \"العطلات الرسمية\")\n                    :op8 (n4h / \"قواعد السلامة والصحة المهنية\")\n                    :op9 (n4i / \"إصابات العمل والتعويض عنها\")))\n   :ARG2 (n3 / and\n            :op1 (n3a / \"العامل العرضي\")\n            :op2 (n3b / \"العامل الموسمي\")\n            :op3 (n3c / \"العامل المؤقت\"))\n   :condition (n5 / \"ما يقرره الوزير\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "7_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article7_exclusion",
+          "applies_to": "article7_exclusion_rule",
+          "node_map": "n1=استثناء | n2=تطبيق | n3=أحكام هذا النظام | n4=الفئات المستثناة",
+          "amr_code": "(n1 / \"استثناء\"\n   :ARG1 (n4 / and\n            :op1 (n4a / \"أفراد أسرة صاحب العمل\"\n                    :example (n4a0 / and :op1 (n4a1 / \"زوج\") :op2 (n4a2 / \"أصول\") :op3 (n4a3 / \"فروع\"))\n                    :condition (n4a4 / \"منشأة لا تضم سواهم\"))\n            :op2 (n4b / \"خدم المنازل ومن في حكمهم\")\n            :op3 (n4c / \"عمال البحر\"\n                    :location (n4c1 / \"سفن\" \n                                 :mod (n4c2 / \"حمولة\" :quant (n4c3 / < :quant 500 :unit \"طن\"))))\n            :op4 (n4d / \"عمال الزراعة\"\n                    :mod (n4d0 / \"خارج\" :ARG1 (n4d1 / \"الفئات المنصوص عليها في المادة 5\")))\n            :op5 (n4e / \"عاملون غير سعوديين\"\n                    :purpose (n4e1 / \"مهمة محددة\")\n                    :condition (n4e2 / <= :duration (n4e3 / 2 :unit \"شهر\")))\n            :op6 (n4f / \"لاعبو الأندية والاتحادات الرياضية\")\n            :op7 (n4g / \"مدربون\"))\n   :ARG2 (n2 / \"تطبيق\" \n            :ARG1 (n3 / \"أحكام هذا النظام\")))"
+        },
+        {
+          "graph_id": "graph_article7_regulation",
+          "applies_to": "article7_obligation_rule",
+          "node_map": "n1=وضع | n2=الوزارة | n3=لائحة خاصة | n4=خدم المنازل | n5=مجلس الوزراء",
+          "amr_code": "(n1 / \"وضع\"\n   :ARG0 (n2 / \"الوزارة\" \n            :mod (n2a / \"تنسيق\" :prep-with \"الجهات المختصة\"))\n   :ARG1 (n3 / \"لائحة خاصة\" \n            :for (n4 / \"خدم المنازل ومن في حكمهم\")\n            :topic (n6 / and :op1 \"حقوق\" :op2 \"واجبات\" :op3 \"علاقة تعاقدية\"))\n   :destination (n5 / \"مجلس الوزراء\" \n                   :purpose (n5a / \"اعتماد\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "8_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article8_nullity",
+          "applies_to": "article8_nullity_rule",
+          "node_map": "n1=بطلان | n2=شرط | n3=أحكام هذا النظام | n4=أكثر فائدة | n5=عامل",
+          "amr_code": "(n1 / بطلان\n   :ARG1 (n2 / شرط\n            :mod (n2a / مخالف :ARG1 (n3 / \"أحكام هذا النظام\")))\n   :condition (n4 / \"أكثر فائدة\" :beneficiary (n5 / عامل)))"
+        },
+        {
+          "graph_id": "graph_article8_settlement",
+          "applies_to": "article8_settlement_rule",
+          "node_map": "n1=بطلان | n2=إبراء | n3=مصالحة | n4=حقوق العامل | n5=سريان عقد العمل",
+          "amr_code": "(n1 / بطلان\n   :ARG1 (n0 / or :op1 (n2 / إبراء) :op2 (n3 / مصالحة))\n   :topic (n4 / \"حقوق العامل\")\n   :time (n5 / \"سريان عقد العمل\")\n   :condition (n6 / \"أكثر فائدة\" :beneficiary (n7 / عامل)))"
+        },
+        {
+          "graph_id": "graph_article8_acquired_rights",
+          "applies_to": "article8_acquired_rights_rule",
+          "node_map": "n1=لا يخل | n2=بطلان | n3=حقوق | n4=أفضل | n5=عامل | n6=عقد | n7=اتفاق | n8=نظام آخر",
+          "amr_code": "(n1 / \"لا يخل\"\n   :ARG0 (n2 / بطلان)\n   :ARG1 (n3 / حقوق \n            :mod (n4 / أفضل)\n            :beneficiary (n5 / عامل)\n            :source (n0 / or :op1 (n6 / \"عقد العمل\") :op2 (n7 / اتفاق) :op3 (n8 / \"نظام آخر\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "9_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article9_arabic_obligation",
+          "applies_to": "article9_LL",
+          "node_map": "n1=وجوب | n2=استعمال | n3a=اللغة العربية | n4=وثائق | n5=اعتماد | n5a=النص العربي",
+          "amr_code": "(n1 / and\n   :op1 (n2 / وجوب\n           :ARG1 (n3 / استعمال\n                    :ARG1 (n3a / \"اللغة العربية\")\n                    :location (n4 / and\n                                :op1 (n4a / البيانات)\n                                :op2 (n4b / السجلات)\n                                :op3 (n4c / الملفات)\n                                :op4 (n4d / \"عقود العمل\")\n                                :op5 (n4e / القرارات)\n                                :op6 (n4f / التعليمات\n                                        :possessor (n4g / \"صاحب العمل\")))))\n   :op2 (n5 / اعتماد\n           :ARG1 (n5a / \"النص العربي\"\n                    :mod (n5b / \"دون غيره\"))\n           :condition (n6 / استعمال\n                         :ARG0 n4g\n                         :ARG1 (n6a / \"لغة أجنبية\")\n                         :accompanied-by n3a)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "10_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article10_LL",
+          "applies_to": "article10_LL",
+          "node_map": "n1=حساب | n2b=المدد | n2c=المواعيد | n3=التقويم الهجري | n4=نص | n5a=عقد العمل | n5b=لائحة تنظيم العمل",
+          "amr_code": "(n1 / حساب\n   :ARG1 (n2 / and\n            :op1 (n2b / المدد)\n            :op2 (n2c / المواعيد)\n            :mod (n2a / كل)\n            :source (n2d / \"هذا النظام\"))\n   :scale (n3 / \"التقويم الهجري\")\n   :condition (n4 / نص\n                 :mod (n4a / \"على خلاف ذلك\")\n                 :location (n5 / or\n                              :op1 (n5a / \"عقد العمل\")\n                              :op2 (n5b / \"لائحة تنظيم العمل\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "11_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article11_subcontractor",
+          "applies_to": "article11_subcontractor_rule",
+          "node_map": "n1=وجوب | n3=منح | n2=المكلف | n4=حقوق ومزايا | n5=مماثلة | n6=مسؤولية تضامنية | n7=صاحب العمل الأصلي",
+          "amr_code": "(n1 / وجوب\n   :ARG1 (n3 / منح\n            :ARG0 (n2 / or :op1 (n2a / \"شخص طبيعي\") :op2 (n2b / \"شخص معنوي\"))\n            :ARG1 (n4 / \"حقوق ومزايا\" :mod (n4a / كافة))\n            :ARG2 (n4b / \"عمال المكلف\")\n            :degree (n5 / مماثلة\n                        :ARG2 (n5a / \"الحقوق التي يمنحها صاحب العمل الأصلي\")))\n   :condition (n8 / عهد\n                 :ARG0 (n7 / \"صاحب العمل الأصلي\")\n                 :ARG1 n2\n                 :ARG2 (n8c / or :op1 (n8a / \"عمل أصلي\") :op2 (n8b / \"جزء من عمل\")))\n   :concession (n6 / \"مسؤولية تضامنية\"\n                  :ARG1 n7\n                  :ARG1 n2))"
+        },
+        {
+          "graph_id": "graph_article11_multiple_employers",
+          "applies_to": "article11_multiple_employers_rule",
+          "node_map": "n1=مسؤولية تضامنية | n2=أصحاب العمل | n3=الوفاء بالالتزامات",
+          "amr_code": "(n1 / \"مسؤولية تضامنية\"\n   :ARG1 (n2 / \"أصحاب العمل\" \n            :mod (n2a / تعدد))\n   :purpose (n3 / \"الوفاء بالالتزامات\"\n               :source (n4 / and\n                          :op1 (n4a / \"هذا النظام\")\n                          :op2 (n4b / \"عقود العمل\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "12_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article12_knowledge",
+          "applies_to": "article12_knowledge_rule",
+          "node_map": "n1=وجوب | n2=معرفة | n3a=صاحب العمل | n3b=العامل | n4=أحكام نظام العمل",
+          "amr_code": "(n1 / وجوب\n   :ARG1 (n2 / معرفة\n            :ARG0 (n3 / and :op1 (n3a / \"صاحب العمل\") :op2 (n3b / العامل))\n            :ARG1 (n4 / \"أحكام نظام العمل\" :mod (n4a / \"جميع محتوياته\"))\n            :purpose (n5 / and \n                        :op1 (n5a / \"بينة من أمره\")\n                        :op2 (n5b / \"العلم بالحقوق والواجبات\"))))"
+        },
+        {
+          "graph_id": "graph_article12_regulation_submission",
+          "applies_to": "article12_regulation_submission_rule",
+          "node_map": "n1=تقديم | n2=صاحب العمل | n3=لائحة تنظيم العمل | n4=الوزارة | n5a=سنة",
+          "amr_code": "(n1 / تقديم\n   :ARG0 (n2 / \"صاحب العمل\"\n            :condition (n2a / more-than :quant 10 :inclusive t :unit عامل))\n   :ARG1 (n3 / \"لائحة تنظيم العمل\"\n            :mod (n3a / شاملة)\n            :topic (n7 / and \n                     :op1 (n7a / الميزات)\n                     :op2 (n7b / \"المخالفات والجزاءات التأديبية\")))\n   :ARG2 (n4 / الوزارة)\n   :time (n5 / مدة \n            :duration (n5a / 1 :unit سنة)\n            :start-point (n6 / or \n                            :op1 (n6a / \"تاريخ سريان النظام\")\n                            :op2 (n6b / \"تاريخ بلوغ النصاب\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "13_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article13_ministry_obligation",
+          "applies_to": "article13_ministry_obligation_rule",
+          "node_map": "n1=اعتماد | n2=الوزارة | n3=لائحة تنظيم العمل | n4=مدة 60 يوم | n5=نفاذ",
+          "amr_code": "(n1 / اعتماد\n   :ARG0 (n2 / الوزارة)\n   :ARG1 (n3 / or \n            :op1 (n3b / \"لائحة تنظيم العمل\") \n            :op2 (n3a / \"تعديلات اللائحة\"))\n   :time (n4 / مدة \n            :duration (n4a / 60 :unit (n4b / يوم))\n            :start-point (n4c / \"تاريخ تقديمها\"))\n   :concession (n5 / نفاذ \n                  :ARG1 n3\n                  :condition (n6 / انقضاء \n                                :ARG1 n4\n                                :mod (n6a / \"بدون موافقة أو اعتراض\"))))"
+        },
+        {
+          "graph_id": "graph_article13_employer_obligation",
+          "applies_to": "article13_employer_obligation_rule",
+          "node_map": "n1=إعلان | n2=صاحب العمل | n3=اللائحة | n4a=مكان ظاهر",
+          "amr_code": "(n1 / إعلان\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / اللائحة)\n   :location (n4 / or \n                :op1 (n4a / \"مكان ظاهر في المنشأة\")\n                :op2 (n4b / \"وسيلة تكفل معرفة العاملين\"))\n   :condition (n5 / اعتماد :mod (n5a / بعد) :ARG1 n3))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "14_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article14_LL",
+          "applies_to": "article14_LL",
+          "node_map": "n1=إصدار | n2=الوزير | n3=قرار | n4=لوائح تنظيم العمل | n5=استرشاد | n6=أصحاب العمل",
+          "amr_code": "(n1 / إصدار\n   :ARG0 (n2 / الوزير)\n   :instrument (n3 / قرار)\n   :ARG1 (n4 / \"لوائح تنظيم العمل\"\n            :mod (n4c / or \n                    :op1 (n4a / نموذج) \n                    :op2 (n4b / نماذج)))\n   :purpose (n5 / استرشاد\n               :ARG0 (n6 / \"أصحاب العمل\")\n               :ARG1 n4))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "15_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article15_LL",
+          "applies_to": "article15_LL",
+          "node_map": "n1=إبلاغ | n2=صاحب العمل | n3=مكتب العمل | n4=كتابة | n5=وقت البدء | n7a=اسم المنشأة | n8b=السجل التجاري | n6c=عدد العمال | n6d=مدير المنشأة | n6e=بيانات إضافية",
+          "amr_code": "(n1 / إبلاغ\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / \"مكتب العمل المختص\")\n   :manner (n4 / كتابة)\n   :time (n5 / \"بدء العمل في المنشأة\")\n   :topic (n6 / and\n            :op1 (n6a / and\n                    :op1 (n7a / \"اسم المنشأة\")\n                    :op2 (n7b / نوعها)\n                    :op3 (n7c / مركزها)\n                    :op4 (n7d / \"عنوان المراسلات\")\n                    :purpose (n7e / \"سهولة الاتصال\"))\n            :op2 (n6b / and\n                    :op1 (n8a / \"النشاط الاقتصادي\")\n                    :op2 (n8b / \"رقم السجل التجاري أو الترخيص\")\n                    :op3 (n8c / تاريخه)\n                    :op4 (n8d / \"جهة إصدار الترخيص\")\n                    :op5 (n8e / \"صورة السجل أو الترخيص\"))\n            :op3 (n6c / \"عدد العمال المراد تشغيلهم\")\n            :op4 (n6d / \"اسم مدير المنشأة المسؤول\")\n            :op5 (n6e / \"أي بيانات أخرى تطلبها الوزارة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "16_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article16_representative",
+          "applies_to": "article16_LL",
+          "node_map": "n1=تعيين | n2=صاحب العمل | n3=مسؤول | n4=مكان العمل | n5=إبلاغ",
+          "amr_code": "(n1 / تعيين\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / مسؤول :mod (n3a / \"يمثله في مكان العمل\"))\n   :condition (n4 / عدم :ARG0-of (n5 / تمكن :ARG0 n2 :ARG1 (n6 / \"ممارسة العمل بنفسه\"))))\n(n7 / إبلاغ\n   :ARG0 n2\n   :ARG1 (n8 / \"مكتب العمل المختص\")\n   :ARG2 (n9 / and :op1 (n9a / اسم) :op2 (n9b / or :op1 شريك :op2 مدير))\n   :time (n10 / \"سبعة أيام\" :source (n10a / \"تولي المدير الجديد\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "17_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article17_records",
+          "applies_to": "article17_records_rule",
+          "node_map": "n1=احتفاظ | n2=صاحب العمل | n3=سجلات | n4=كشوف | n5=ملفات | n6=مكان العمل",
+          "amr_code": "(n1 / احتفاظ\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / and\n            :op1 (n4 / سجلات)\n            :op2 (n5 / كشوف)\n            :op3 (n6 / ملفات))\n   :location (n7 / \"مكان العمل\")\n   :condition (n8 / تحديد\n                 :ARG0 (n9 / لائحة)\n                 :ARG1 n3))"
+        },
+        {
+          "graph_id": "graph_article17_schedule",
+          "applies_to": "article17_schedule_rule",
+          "node_map": "n1=وضع | n2=صاحب العمل | n3=جدول | n4=مواعيد العمل | n5=فترات الراحة | n6=يوم الراحة الأسبوعي | n7=مناوبات",
+          "amr_code": "(n1 / وضع\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / جدول\n            :topic (n0 / and\n                      :op1 (n4 / \"مواعيد العمل\")\n                      :op2 (n5 / \"فترات الراحة\")\n                      :op3 (n6 / \"يوم الراحة الأسبوعي\")\n                      :op4 (n7 / مناوبات\n                               :mod (n8 / \"بدء وانتهاء\"))))\n   :location (n9 / \"مكان ظاهر\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "18_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article18_continuity",
+          "applies_to": "article18_continuity_rule",
+          "node_map": "n1=استمرار | n2=عقد العمل | n3=انتقال ملكية",
+          "amr_code": "(n1 / استمرار\n   :ARG1 (n2 / \"عقد العمل\")\n   :condition (n3 / انتقال :ARG1 (n4 / ملكية :source (n5 / منشأة))))"
+        },
+        {
+          "graph_id": "graph_article18_solidarity",
+          "applies_to": "article18_solidarity_rule",
+          "node_map": "n1=مسؤولية | n2=تضامن | n3=صاحب العمل السابق | n4=صاحب العمل الجديد | n5=حقوق | n6=عامل",
+          "amr_code": "(n1 / مسؤولية\n   :mod (n2 / تضامن)\n   :ARG0 (n0 / and :op1 (n3 / \"صاحب العمل السابق\") :op2 (n4 / \"صاحب العمل الجديد\"))\n   :topic (n5 / حقوق :beneficiary (n6 / عامل)))"
+        },
+        {
+          "graph_id": "graph_article18_agreement",
+          "applies_to": "article18_agreement_rule",
+          "node_map": "n1=اتفاق | n2=انتقال حقوق | n3=موافقة خطية | n4=عامل",
+          "amr_code": "(n1 / اتفاق\n   :topic (n2 / انتقال :ARG1 (n3 / حقوق :beneficiary (n4 / عامل)))\n   :mod (n5 / استثناء :ARG1 \"المسؤولية التضامنية\")\n   :condition (n6 / موافقة :ARG0 n4 :mod (n7 / خطية)))"
+        },
+        {
+          "graph_id": "graph_article18_termination",
+          "applies_to": "article18_termination_right_rule",
+          "node_map": "n1=إنهاء | n2=عقد | n3=عامل | n4=عدم موافقة | n5=تصفية مستحقات",
+          "amr_code": "(n1 / إنهاء\n   :ARG0 (n3 / عامل)\n   :ARG1 (n2 / \"عقد العمل\")\n   :condition (n4 / عدم :ARG1 (n5 / موافقة))\n   :purpose (n6 / تصفية :ARG1 (n7 / مستحقات) :source (n8 / \"صاحب العمل السابق\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "19_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article19_priority",
+          "applies_to": "article19_LL",
+          "node_map": "n1=اعتبار | n2=مبالغ | n3=عامل | n4=ورثة | n5=ديون ممتازة | n6=درجة أولى | n7=امتياز | n8=أموال صاحب العمل",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / مبالغ :beneficiary (n0 / or :op1 (n3 / عامل) :op2 (n4 / ورثة)))\n   :ARG2 (n5 / \"ديون ممتازة\" :mod (n6 / \"درجة أولى\"))\n   :topic (n7 / امتياز :location (n8 / \"أموال صاحب العمل\")))"
+        },
+        {
+          "graph_id": "graph_article19_bankruptcy",
+          "applies_to": "article19_LL",
+          "node_map": "n1=دفع | n2=مبلغ معجل | n3=أجر شهر | n4=عامل | n5=قبل مصروفات",
+          "amr_code": "(n1 / دفع\n   :ARG1 (n2 / \"مبلغ معجل\" :equiv (n3 / أجر :duration (n4 / شهر)))\n   :ARG2 (n5 / عامل)\n   :condition (n0 / or :op1 (n8 / إفلاس) :op2 (n9 / تصفية))\n   :time (n6 / قبل \n            :op1 (n7 / مصروفات \n                    :example (n11 / and \n                                :op1 (n10 / قضائية) \n                                :op2 n8 \n                                :op3 n9))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "20_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article20_misuse",
+          "applies_to": "article20_LL",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=عامل | n4=إساءة | n5=استعمال | n6=أحكام | n7=نظام",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n0 / or :op1 (n2 / \"صاحب العمل\") :op2 (n3 / عامل))\n   :ARG2 (n4 / إساءة\n            :topic (n5 / استعمال\n                     :ARG1 (n01 / and\n                              :op1 (n6 / أحكام :mod (n7 / \"هذا النظام\"))\n                              :op2 (n8 / قرارات)\n                              :op3 (n9 / لوائح)))))"
+        },
+        {
+          "graph_id": "graph_article20_pressure",
+          "applies_to": "article20_LL",
+          "node_map": "n1=حظر | n2=ضغط | n3=حرية | n4=طرف آخر",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n0 / or :op1 (n2 / \"صاحب العمل\") :op2 (n3 / عامل))\n   :ARG2 (n4 / ضغط\n            :ARG1 (n5 / حرية\n                     :poss (n6 / or :op1 (n6a / \"الطرف الآخر\") :op2 عمال :op3 \"أصحاب عمل\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "21_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article21_LL",
+          "applies_to": "article21_LL",
+          "node_map": "n1=تسوية | n2=خلافات | n3=هيئة | n4=وزارة العمل",
+          "amr_code": "(n1 / تسوية\n   :ARG1 (n2 / خلافات :mod (n2a / عمالية))\n   :ARG0 (n3 / and\n            :op1 (n3a / \"هيئة تسوية الخلافات العمالية\")\n            :op2 (n3b / \"وزارة العمل\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "22_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article22_LL",
+          "applies_to": "article22_LL",
+          "node_map": "n1=إنشاء | n2=وحدات توظيف | n3=الوزارة | n4=مناطق",
+          "amr_code": "(n1 / إنشاء\n   :ARG0 (n2 / الوزارة)\n   :ARG1 (n3 / \"وحدات توظيف\")\n   :location (n4 / مناطق :mod (n4a / \"تحددها الوزارة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "23_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article23_LL",
+          "applies_to": "article23_LL",
+          "node_map": "n1=تسجيل | n2=طالب عمل | n3=وحدة توظيف | n4=بيانات",
+          "amr_code": "(n1 / تسجيل\n   :ARG0 (n2 / \"طالب عمل\")\n   :ARG1 (n3 / \"وحدة التوظيف\")\n   :ARG2 (n4 / بيانات\n            :consist-of (n5 / and\n                           :op1 (n5a / \"تاريخ الميلاد\")\n                           :op2 (n5b / مؤهلات)\n                           :op3 (n5c / \"أعمال سابقة\")\n                           :op4 (n5d / عنوان))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "24_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article24_regulation_scope",
+          "applies_to": "article24_LL",
+          "node_map": "n1=تحديد | n2=لائحة | n3=قواعد | n4=إجراءات | n5=سير العمل | n6=وحدات التوظيف | n7=نماذج | n8=تصنيف مهن",
+          "amr_code": "(n1 / تحديد\n   :ARG0 (n2 / لائحة)\n   :ARG1 (n0 / and\n            :op1 (n3 / قواعد :mod (n5 / \"سير العمل\" :location (n6 / \"وحدات التوظيف\")))\n            :op2 (n4 / إجراءات :mod n5)\n            :op3 (n7 / نماذج\n                    :consist-of (n01 / and\n                                    :op1 (n8 / سجلات)\n                                    :op2 (n9 / إشعارات)\n                                    :op3 (n10 / أوراق)))\n            :op4 (n11 / جداول\n                    :topic (n12 / تصنيف :ARG1 (n13 / مهن))))\n   :purpose (n14 / أساس :ARG1 (n15 / تنظيم :topic (n16 / \"عمليات التوظيف\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "25_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article25_vacancies",
+          "applies_to": "article25_vacancies",
+          "node_map": "n1=إرسال | n2=صاحب العمل | n3=مكتب العمل | n4=بيان | n5=أعمال شاغرة | n6=مستحدثة | n7=خمسة عشر يوماً",
+          "amr_code": "(n1 / إرسال\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n4 / بيان\n            :topic (n0 / and\n                      :op1 (n5 / \"أعمال شاغرة\")\n                      :op2 (n6 / مستحدثة)\n                      :op3 (n5a / أنواع)\n                      :op4 (n5b / مكان)\n                      :op5 (n5c / \"أجر مخصص\")\n                      :op6 (n5d / \"شروط الشغل\")))\n   :ARG2 (n3 / \"مكتب العمل المختص\")\n   :time (n7 / \"مدة لا تتجاوز خمسة عشر يوماً\"\n            :source (n8 / \"تاريخ الشغور أو الاستحداث\")))"
+        },
+        {
+          "graph_id": "graph_article25_nomination_response",
+          "applies_to": "article25_nomination",
+          "node_map": "n1=إرسال | n2=صاحب العمل | n3=إشعار | n4=توظيف | n5=مواطن | n6=سبعة أيام",
+          "amr_code": "(n1 / إرسال\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إشعار\n            :topic (n4 / توظيف\n                     :ARG1 (n5 / مواطن\n                               :ARG0-of (n5a / ترشيح :ARG0 (n6a / \"وحدة التوظيف\")))))\n   :ARG2 (n6b / \"مكتب العمل\")\n   :time (n7 / \"سبعة أيام\"\n            :source (n8 / \"تاريخ تسلم خطاب الترشيح\")))"
+        },
+        {
+          "graph_id": "graph_article25_worker_data",
+          "applies_to": "article25_worker_data",
+          "node_map": "n1=إرسال | n2=صاحب العمل | n3=بيان | n4=أسماء | n5=وظائف | n6=مهن | n7=أجور | n8=شهر محرم",
+          "amr_code": "(n1 / إرسال\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / بيان\n            :consist-of (n0 / and\n                           :op1 (n4 / أسماء :beneficiary (n9 / عمال))\n                           :op2 (n5 / وظائف)\n                           :op3 (n6 / مهن)\n                           :op4 (n7 / أجور)\n                           :op5 (n7a / أعمار)\n                           :op6 (n7b / جنسيات)\n                           :op7 (n7c / \"أرقام رخص العمل\" :mod (n7d / \"غير السعوديين\"))))\n   :ARG2 (n8a / \"مكتب العمل\")\n   :time (n8 / \"شهر محرم\" :frequency (n8b / \"كل عام\")))"
+        },
+        {
+          "graph_id": "graph_article25_annual_report",
+          "applies_to": "article25_annual_report",
+          "node_map": "n1=إرسال | n2=صاحب العمل | n3=تقرير | n4=حالة العمل | n5=شهر محرم",
+          "amr_code": "(n1 / إرسال\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / تقرير\n            :topic (n0 / and\n                      :op1 (n4 / \"حالة العمل\")\n                      :op2 (n4a / ظروفه)\n                      :op3 (n4b / طبيعته)\n                      :op4 (n4c / \"نقص وزيادة الأعمال المتوقعة\")))\n   :ARG2 (n5a / \"مكتب العمل\")\n   :time (n5 / \"شهر محرم\" :frequency (n5b / \"كل عام\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "26_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article26_saudization_obligation",
+          "applies_to": "article26_saudization_obligation",
+          "node_map": "n1=يجب | n2=منشآت | n3=توظيف | n4=سعوديون | n5=نسبة | n6=75%",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / منشآت :mod (n2a / جميع))\n   :ARG1 (n0 / and\n            :op1 (n3 / استقطاب :ARG1 (n4 / سعوديون))\n            :op2 (n3a / توظيف :ARG1 n4)\n            :op3 (n3b / \"توفير وسائل استمرار\" :beneficiary n4)\n            :op4 (n3c / \"إتاحة فرصة\" :beneficiary n4))\n   :constraint (n5 / نسبة\n                  :quant (>= 75)\n                  :unit \"%\"\n                  :domain (n6 / عمال :mod (n4a / سعوديون))\n                  :of (n7 / \"مجموع العمال\")))"
+        },
+        {
+          "graph_id": "graph_article26_minister_discretion",
+          "applies_to": "article26_minister_discretion",
+          "node_map": "n1=يجوز | n2=الوزير | n3=تخفيض | n4=نسبة | n5=مؤقت | n6=عدم توافر كفايات",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / الوزير)\n   :ARG1 (n3 / تخفيض\n            :ARG1 (n4 / نسبة :quant 75 :unit \"%\")\n            :mod (n5 / مؤقت))\n   :condition (n6 / or\n                 :op1 (n6a / \"عدم توافر كفايات فنية\")\n                 :op2 (n6b / \"عدم توافر مؤهلات دراسية\")\n                 :op3 (n6c / \"تعذر إشغال الوظائف بمواطنين\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "27_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article27_LL",
+          "applies_to": "article27_LL",
+          "node_map": "n1=يجوز | n2=الوزير | n3=إلزام | n4=أصحاب العمل | n5=تسجيل | n6=عمال | n7=وحدات التوظيف",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / الوزير)\n   :ARG1 (n3 / إلزام\n            :ARG0 n2\n            :ARG1 (n4 / \"أصحاب العمل\"\n                     :mod (n4a / \"بعض النشاطات والمهن والمناطق\"))\n            :topic (n5 / عدم\n                     :ARG0-of (n6 / توظيف :ARG1 (n7 / عمال))\n                     :condition (n8 / تسجيل\n                                  :ARG0 n7\n                                  :ARG1 (n9 / \"وحدات التوظيف\"))))\n   :condition (n10 / اقتضاء)\n   :manner (n11 / قرار :ARG0 n2))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "28_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article28_disabled_employment",
+          "applies_to": "article28_disabled_employment",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=تشغيل | n4=معوقون | n5=4% | n6=25 عاملاً فأكثر",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\"\n            :condition (n6 / تشغيل\n                          :quant (>= 25)\n                          :unit عامل))\n   :ARG1 (n3 / تشغيل\n            :ARG0 n2\n            :ARG1 (n4 / معوقون\n                     :mod (n4a / \"مؤهلون مهنياً\"))\n            :quant (>= 4)\n            :unit \"%\"\n            :of (n5 / \"مجموع العمال\")\n            :manner (n7 / or\n                       :op1 (n7a / \"ترشيح وحدات التوظيف\")\n                       :op2 (n7b / غيرها))))"
+        },
+        {
+          "graph_id": "graph_article28_reporting",
+          "applies_to": "article28_reporting",
+          "node_map": "n1=إرسال | n2=صاحب العمل | n3=بيان | n4=وظائف معوقين | n5=مكتب العمل",
+          "amr_code": "(n1 / إرسال\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / بيان\n            :consist-of (n0 / and\n                           :op1 (n4 / \"عدد الوظائف\" :ARG0-of (n4a / يشغلها :ARG0 (n4b / معوقون)))\n                           :op2 (n4c / أجر :beneficiary n4b)))\n   :ARG2 (n5 / \"مكتب العمل المختص\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "29_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article29_LL",
+          "applies_to": "article29_LL",
+          "node_map": "n1=يلتزم | n2=صاحب العمل | n3=توظيف | n4=عامل مصاب | n5=عمل مناسب | n6=إصابة عمل | n7=نقص قدرات",
+          "amr_code": "(n1 / يلتزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / توظيف\n            :ARG0 n2\n            :ARG1 (n4 / عامل\n                     :ARG0-of (n6 / إصابة :mod (n6a / \"إصابة عمل\")))\n            :ARG2 (n5 / \"عمل مناسب\"\n                     :ARG1 (n5a / أجر :mod (n5b / \"محدد للعمل\"))))\n   :condition (n7 / نقص\n                 :ARG1 (n7a / قدرات :poss n4)\n                 :mod (n7b / \"لا يمنع من أداء عمل آخر\"))\n   :mod (n8 / \"لا يخل بالتعويض المستحق\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "30_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article30_LL",
+          "applies_to": "article30_LL",
+          "node_map": "n1=حظر | n2=شخص | n3=ممارسة | n4=نشاط توظيف | n5=استقدام | n6=ترخيص | n7=وزارة",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / شخص :mod (n2a / or :op1 (n2b / طبيعي) :op2 (n2c / اعتباري)))\n   :ARG1 (n3 / ممارسة\n            :ARG1 (n0 / or\n                     :op1 (n4 / \"نشاط توظيف السعوديين\")\n                     :op2 (n5 / \"نشاط استقدام العمال\")))\n   :condition (n6 / عدم\n                 :ARG0-of (n7 / ترخيص\n                             :ARG0 (n8 / وزارة)\n                             :ARG1 n2)))"
+        },
+        {
+          "graph_id": "graph_article30_regulation",
+          "applies_to": "article30_regulation",
+          "node_map": "n1=تحدد | n2=لائحة | n3=شروط | n4=ترخيص | n5=تجديد | n6=إلغاء",
+          "amr_code": "(n1 / تحدد\n   :ARG0 (n2 / لائحة)\n   :ARG1 (n0 / and\n            :op1 (n3 / مهمات :poss (n3a / \"كل نشاط\"))\n            :op2 (n4 / \"شروط منح الترخيص\")\n            :op3 (n4a / \"شروط تجديده\")\n            :op4 (n5 / واجبات)\n            :op5 (n6 / محظورات)\n            :op6 (n7 / \"قواعد الإلغاء\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "31_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article31_LL",
+          "applies_to": "article31_LL",
+          "node_map": "n1=اعتبار | n2=عمال سعوديون | n3=مكاتب | n4=عمال لدى صاحب العمل | n5=علاقة عقدية",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / عمال\n            :mod (n2a / سعوديون)\n            :ARG0-of (n3a / توظيف :ARG0 (n3 / مكاتب)))\n   :ARG2 (n4 / عمال :location (n4a / \"لدى صاحب العمل\"))\n   :manner (n5 / ارتباط\n              :mod (n5a / \"علاقة عقدية مباشرة\")\n              :ARG0 n2\n              :ARG1 (n6 / \"صاحب العمل\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "32_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article32_LL",
+          "applies_to": "article32_LL",
+          "node_map": "n1=حظر | n2=استقدام | n3=موافقة وزارة",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / استقدام :purpose (n2a / عمل))\n   :condition (n3 / عدم\n                 :ARG0-of (n4 / موافقة :ARG0 (n5 / وزارة))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "33_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article33_prohibition",
+          "applies_to": "article33_prohibition",
+          "node_map": "n1=حظر | n2=غير السعودي | n3=ممارسة عمل | n4=رخصة عمل | n5=وزارة",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / \"غير السعودي\")\n   :ARG2 (n3 / ممارسة :ARG1 (n3a / عمل))\n   :condition (n4 / عدم\n                 :ARG0-of (n5 / حصول\n                             :ARG0 n2\n                             :ARG1 (n6 / \"رخصة عمل\"\n                                      :ARG0 (n7 / وزارة)))))"
+        },
+        {
+          "graph_id": "graph_article33_conditions",
+          "applies_to": "article33_conditions",
+          "node_map": "n1=شروط | n2=رخصة | n3=دخول مشروع | n4=كفايات مهنية | n5=تعاقد مع صاحب عمل",
+          "amr_code": "(n1 / شروط\n   :ARG1 (n2 / \"رخصة عمل\")\n   :consist-of (n0 / and\n                  :op1 (n3 / دخول :mod (n3a / مشروع) :mod (n3b / \"مصرح بالعمل\"))\n                  :op2 (n4 / كفايات :mod (n4a / or :op1 (n4b / مهنية) :op2 (n4c / دراسية)))\n                  :op3 (n5 / تعاقد\n                           :ARG0 n2\n                           :ARG1 (n6 / \"صاحب عمل\")\n                           :mod (n5a / \"تحت مسؤوليته\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "34_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article34_LL",
+          "applies_to": "article34_LL",
+          "node_map": "n1=عدم إغناء | n2=تصريح | n3=ترخيص | n4=رخصة العمل",
+          "amr_code": "(n1 / عدم\n   :ARG0-of (n2 / إغناء\n               :ARG0 (n3 / or :op1 (n3a / تصريح) :op2 (n3b / ترخيص)\n                        :source (n3c / \"جهة أخرى\"))\n               :ARG1 (n4 / \"رخصة العمل\")\n               :purpose (n5 / \"ممارسة العمل أو المهنة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "35_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article35_LL",
+          "applies_to": "article35_LL",
+          "node_map": "n1=تأكد | n2=جهة مختصة | n3=عدم وجود سعوديين | n4=قبل تجديد رخصة العمل",
+          "amr_code": "(n1 / تأكد\n   :ARG0 (n2 / \"جهة مختصة\")\n   :ARG1 (n3 / عدم\n            :ARG0-of (n4 / وجود\n                        :ARG1 (n5 / سعوديون\n                                 :mod (n5a / and\n                                         :op1 (n5b / \"توافر الشروط المطلوبة\")\n                                         :op2 (n5c / \"رغبة في العمل\")))))\n   :time (n6 / \"قبل تجديد رخصة العمل\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "36_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article36_LL",
+          "applies_to": "article36_LL",
+          "node_map": "n1=تحديد | n2=الوزير | n3=مهن محظورة | n4=غير السعوديين | n5=قرار",
+          "amr_code": "(n1 / تحديد\n   :ARG0 (n2 / الوزير)\n   :ARG1 (n3 / and\n            :op1 (n3a / مهن)\n            :op2 (n3b / أعمال))\n   :mod (n4 / حظر :ARG0 (n5 / \"غير السعوديين\") :ARG1 n3)\n   :manner (n6 / قرار :ARG0 n2))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "37_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article37_writing_term",
+          "applies_to": "article37_writing_term",
+          "node_map": "n1=يجب | n2=عقد عمل | n3=غير السعودي | n4=مكتوب | n5=محدد المدة",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / \"عقد عمل\"\n            :ARG1 (n3 / \"غير السعودي\")\n            :mod (n4 / and\n                    :op1 (n4a / مكتوب)\n                    :op2 (n4b / \"محدد المدة\"))))"
+        },
+        {
+          "graph_id": "graph_article37_default_term",
+          "applies_to": "article37_default_term",
+          "node_map": "n1=اعتبار | n2=مدة رخصة | n3=مدة العقد | n4=خلو العقد من مدة",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / \"مدة رخصة العمل\")\n   :ARG2 (n3 / \"مدة العقد\")\n   :condition (n4 / خلو\n                 :ARG1 (n5 / \"عقد العمل\")\n                 :ARG2 (n6 / بيان :ARG1 (n7 / مدة))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "38_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article38_employer_prohibition",
+          "applies_to": "article38_employer_prohibition",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=توظيف | n4=مهنة غير مدونة | n5=رخصة عمل",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / توظيف\n            :ARG1 (n4 / عامل)\n            :ARG2 (n5 / مهنة\n                     :mod (n5a / غير\n                               :ARG1 (n5b / مهنة :location (n6 / \"رخصة عمل\"))))))"
+        },
+        {
+          "graph_id": "graph_article38_worker_prohibition",
+          "applies_to": "article38_worker_prohibition",
+          "node_map": "n1=حظر | n2=عامل | n3=اشتغال | n4=غير مهنته | n5=قبل إجراءات التغيير",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / اشتغال\n            :ARG2 (n4 / مهنة :mod (n4a / \"غير مهنته\")))\n   :time (n5 / \"قبل اتخاذ الإجراءات النظامية لتغيير المهنة\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "39_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article39_third_party_work",
+          "applies_to": "article39_third_party_work",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=ترك عامل | n4=عمل لدى غيره | n5=إجراءات نظامية",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n0 / and\n            :op1 (n2 / \"صاحب العمل\")\n            :op2 (n3 / عامل))\n   :ARG2 (n01 / or\n            :op1 (n4 / \"ترك صاحب العمل عامله يعمل لدى غيره\")\n            :op2 (n5 / \"عمل العامل لدى صاحب عمل آخر\")\n            :op3 (n6 / \"توظيف صاحب العمل عامل غيره\"))\n   :condition (n7 / عدم\n                 :ARG0-of (n8 / اتباع\n                             :ARG1 (n9 / \"إجراءات نظامية\"))))"
+        },
+        {
+          "graph_id": "graph_article39_own_account",
+          "applies_to": "article39_own_account",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=عامل | n4=عمل لحساب خاص",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n0 / and\n            :op1 (n2 / \"صاحب العمل\")\n            :op2 (n3 / عامل))\n   :ARG2 (n01 / or\n            :op1 (n4 / \"ترك صاحب العمل عامله يعمل لحسابه الخاص\")\n            :op2 (n5 / \"عمل العامل لحسابه الخاص\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "40_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article40_employer_obligations",
+          "applies_to": "article40_employer_obligations",
+          "node_map": "n1=يتحمل | n2=صاحب العمل | n3=رسوم | n4=استقدام | n5=إقامة | n6=رخصة | n7=تجهيز جثمان",
+          "amr_code": "(n1 / يتحمل\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n0 / and\n            :op1 (n3 / رسوم :topic (n4 / استقدام :ARG1 (n4a / \"عامل غير سعودي\")))\n            :op2 (n3a / رسوم :topic (n5 / إقامة))\n            :op3 (n3b / رسوم :topic (n6 / \"رخصة عمل\" :purpose (n6a / and :op1 (n6b / تجديد) :op2 (n6c / تأخير))))\n            :op4 (n3c / رسوم :topic (n6d / \"تغيير المهنة\"))\n            :op5 (n3d / \"تذكرة عودة\" :beneficiary (n7a / عامل) :destination (n7b / موطنه))\n            :op6 (n7 / \"تجهيز جثمان العامل ونقله\"\n                     :condition (n7c / عدم\n                                   :ARG0-of (n7d / دفن\n                                               :location \"داخل المملكة\"\n                                               :condition (n7e / موافقة :ARG0 (n7f / ذوي)))))))"
+        },
+        {
+          "graph_id": "graph_article40_worker_obligations",
+          "applies_to": "article40_worker_obligations",
+          "node_map": "n1=يتحمل | n2=عامل | n3=تكاليف العودة | n4=عدم صلاحية | n5=رغبة دون سبب",
+          "amr_code": "(n1 / يتحمل\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / تكاليف :topic (n3a / عودة :destination (n3b / بلده)))\n   :condition (n4 / or\n                 :op1 (n4a / \"عدم صلاحية للعمل\")\n                 :op2 (n4b / \"رغبة في العودة دون سبب مشروع\")))"
+        },
+        {
+          "graph_id": "graph_article40_transfer_fees",
+          "applies_to": "article40_transfer_fees",
+          "node_map": "n1=يتحمل | n2=صاحب العمل | n3=رسوم نقل خدمات",
+          "amr_code": "(n1 / يتحمل\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / رسوم :topic (n4 / \"نقل خدمات العامل\"\n                                 :purpose (n4a / \"نقل الخدمات إليه\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "41_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article41_LL",
+          "applies_to": "article41_LL",
+          "node_map": "n1=تحدد | n2=لائحة | n3=شروط | n4=استقدام | n5=نقل خدمات | n6=تغيير مهنة",
+          "amr_code": "(n1 / تحدد\n   :ARG0 (n2 / لائحة)\n   :ARG1 (n0 / and\n            :op1 (n3 / شروط :topic (n4 / استقدام))\n            :op2 (n3a / شروط :topic (n5 / \"نقل الخدمات\"))\n            :op3 (n3b / شروط :topic (n6 / \"تغيير المهنة\"))\n            :op4 (n7 / ضوابط)\n            :op5 (n8 / إجراءات)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "42_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article42_preparation",
+          "applies_to": "article42_preparation",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=إعداد | n4=سعوديون | n5=أعمال فنية | n6=إحلال",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إعداد\n            :ARG0 n2\n            :ARG1 (n4 / عمال :mod (n4a / سعوديون))\n            :purpose (n5 / إحلال :mod (n5a / تدريجي))\n            :ARG2 (n6 / أعمال\n                     :mod (n6a / and\n                              :op1 \"فنية\" :op2 \"إدارية\" :op3 \"مهنية\"))))"
+        },
+        {
+          "graph_id": "graph_article42_registry",
+          "applies_to": "article42_registry",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=إعداد سجل | n4=سعوديون محلون | n5=شروط لائحة",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إعداد\n            :ARG1 (n4 / سجل\n                     :topic (n5 / إحلال\n                               :ARG1 (n6 / عمال :mod (n6a / سعوديون))\n                               :ARG2 (n7 / \"غير سعوديين\"))))\n   :manner (n8 / شروط :ARG0 (n9 / لائحة)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "43_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article43_training_obligation",
+          "applies_to": "article43_training_obligation",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=تدريب | n4=سعوديون | n5=6% | n6=50 عاملاً فأكثر | n7=سنوياً",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\"\n            :condition (n6 / تشغيل :quant (>= 50) :unit عامل))\n   :ARG1 (n3 / تدريب\n            :ARG0 n2\n            :ARG1 (n4 / عمال :mod (n4a / سعوديون))\n            :quant (>= 6)\n            :unit \"%\"\n            :of (n5 / \"مجموع العمال\")\n            :frequency (n7 / سنوياً)))"
+        },
+        {
+          "graph_id": "graph_article43_minister_discretion",
+          "applies_to": "article43_minister_discretion",
+          "node_map": "n1=يجوز | n2=الوزير | n3=رفع النسبة | n4=منشآت محددة",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / الوزير)\n   :ARG1 (n3 / رفع\n            :ARG1 (n3a / نسبة :quant 6 :unit \"%\")\n            :ARG2 (n4 / منشآت\n                     :mod (n4a / \"يحددها بقرار\"\n                               :ARG0 n2))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "44_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article44_LL",
+          "applies_to": "article44_LL",
+          "node_map": "n1=يجب | n2=برنامج تدريب | n3=قواعد | n4=مدة | n5=ساعات | n6=شهادات | n7=لائحة",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / \"برنامج التدريب\"\n            :consist-of (n0 / and\n                           :op1 (n3 / قواعد :topic (n3a / تدريب))\n                           :op2 (n3b / شروط)\n                           :op3 (n4 / مدة)\n                           :op4 (n5 / ساعات)\n                           :op5 (n5a / \"برامج تدريبية\" :mod (n5b / and :op1 نظرية :op2 عملية))\n                           :op6 (n5c / \"طريقة الاختبار\")\n                           :op7 (n6 / شهادات)))\n   :manner (n7 / معايير :ARG0 (n8 / لائحة)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "45_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article45_LL",
+          "applies_to": "article45_LL",
+          "node_map": "n1=عقد | n2=التأهيل والتدريب | n3=صاحب العمل | n4=تأهيل | n5=شخص | n6=مهنة معينة",
+          "amr_code": "(n1 / عقد\n   :domain (n2 / \"عقد التأهيل والتدريب\")\n   :ARG0 (n3 / \"صاحب العمل\")\n   :ARG1 (n4 / or :op1 (n4a / تأهيل) :op2 (n4b / تدريب))\n   :ARG2 (n5 / شخص)\n   :purpose (n6 / إعداد :ARG1 n5 :ARG2 (n7 / مهنة :mod (n7a / معينة))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "46_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article46_LL",
+          "applies_to": "article46_LL",
+          "node_map": "n1=يجب | n2=عقد التدريب | n3=مكتوب | n4=نوع مهنة | n5=مدة | n6=مكافأة | n7=حظر قطعة",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / \"عقد التأهيل أو التدريب\"\n            :mod (n3 / مكتوب)\n            :consist-of (n0 / and\n                           :op1 (n4 / نوع :ARG1 (n4a / مهنة :mod (n4b / \"متعاقد للتدريب\")))\n                           :op2 (n5 / مدة :mod (n5a / \"مراحل متتابعة\"))\n                           :op3 (n6 / مكافأة :topic (n6a / متدرب) :frequency (n6b / \"كل مرحلة\"))))\n   :condition (n7 / حظر\n                 :ARG1 (n7a / تحديد\n                           :ARG1 n6\n                           :manner (n7b / or\n                                      :op1 (n7c / قطعة)\n                                      :op2 (n7d / إنتاج)))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "47_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article47_LL",
+          "applies_to": "article47_LL",
+          "node_map": "n1=يجوز | n2=الوزير | n3=إلزام | n4=منشآت | n5=قبول طلاب | n6=تدريب | n7=اتفاق",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / الوزير)\n   :ARG1 (n3 / إلزام\n            :ARG0 n2\n            :ARG1 (n4 / منشآت :mod (n4a / \"يحددها بقرارات\"))\n            :ARG2 (n5 / قبول\n                     :ARG1 (n6 / or\n                               :op1 (n6a / طلاب)\n                               :op2 (n6b / خريجون))\n                     :purpose (n7 / and\n                                 :op1 (n7a / تدريب)\n                                 :op2 (n7b / \"استكمال خبرة عملية\"))))\n   :manner (n8 / اتفاق\n              :ARG0 (n8a / and :op1 (n9 / وزارة) :op2 (n10 / \"إدارة المنشأة\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "48_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article48_termination_right",
+          "applies_to": "article48_termination_right",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=إنهاء عقد | n4=عدم قابلية متدرب | n5=متدرب | n6=ولي",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / or\n            :op1 (n2a / \"صاحب العمل\")\n            :op2 (n2b / متدرب)\n            :op3 (n2c / ولي)\n            :op4 (n2d / وصي))\n   :ARG1 (n3 / إنهاء :ARG1 (n4 / \"عقد التأهيل أو التدريب\"))\n   :condition (n5 / or\n                 :op1 (n5a / \"عدم قابلية المتدرب\" :ARG0-of (n5b / إكمال :ARG1 (n5c / \"برنامج التدريب\")))\n                 :op2 (n5d / \"عدم قدرته\")))"
+        },
+        {
+          "graph_id": "graph_article48_notification",
+          "applies_to": "article48_notification",
+          "node_map": "n1=يجب | n2=طرف ينهي | n3=إبلاغ | n4=أسبوع على الأقل",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / طرف :ARG0-of (n2a / رغبة :ARG1 (n3 / إنهاء)))\n   :ARG1 (n4 / إبلاغ\n            :ARG0 n2\n            :ARG1 (n5 / \"الطرف الآخر\"))\n   :time (n6 / \"قبل أسبوع على الأقل\"\n            :source (n7 / \"تاريخ التوقف عن التدريب\")))"
+        },
+        {
+          "graph_id": "graph_article48_post_training",
+          "applies_to": "article48_post_training",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=إلزام | n4=متدرب | n5=عمل بعد التدريب | n6=ضعف المدة",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إلزام\n            :ARG1 (n4 / متدرب)\n            :ARG2 (n5 / عمل :location (n5a / لديه)))\n   :duration (n6 / مدة\n                :mod (n6a / \"لا تزيد على ضعف مدة التدريب أو سنة أيهما أطول\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "49_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article49_LL",
+          "applies_to": "article49_LL",
+          "node_map": "n1=تسري | n2=أحكام | n3=عقد التأهيل | n4=إجازات | n5=ساعات | n6=سلامة | n7=إصابات",
+          "amr_code": "(n1 / تسري\n   :ARG0 (n2 / أحكام\n            :consist-of (n0 / and\n                           :op1 (n4 / إجازات :mod (n4a / and :op1 سنوية :op2 رسمية))\n                           :op2 (n5 / \"ساعات العمل\" :mod (n5a / \"حد أقصى\"))\n                           :op3 (n5b / \"فترات الراحة\" :mod (n5c / and :op1 يومية :op2 أسبوعية))\n                           :op4 (n6 / \"قواعد السلامة والصحة المهنية\")\n                           :op5 (n7 / \"إصابات العمل\")))\n   :ARG1 (n3 / \"عقد التأهيل والتدريب\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "50_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article50_LL",
+          "applies_to": "article50_LL",
+          "node_map": "n1=عقد العمل | n2=صاحب عمل | n3=عامل | n4=عمل | n5=إدارة | n6=إشراف | n7=أجر",
+          "amr_code": "(n1 / عقد\n   :domain (n1a / \"عقد العمل\")\n   :ARG0 (n2 / \"صاحب عمل\")\n   :ARG1 (n3 / عامل)\n   :ARG2 (n4 / تعهد\n            :ARG0 n3\n            :ARG1 (n5 / عمل\n                     :manner (n6 / or :op1 (n6a / إدارة) :op2 (n6b / إشراف))\n                     :ARG0-of (n6c / خضوع :ARG1 n2))\n            :beneficiary n2\n            :purpose (n7 / أجر)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "51_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article51_writing_obligation",
+          "applies_to": "article51_writing_obligation",
+          "node_map": "n1=يجب | n2=كتابة عقد | n3=نسختان | n4=طرفان",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / كتابة\n            :ARG1 (n3 / \"عقد العمل\")\n            :quant (n4 / 2)\n            :unit نسخة\n            :beneficiary (n5 / طرفان :each (n5a / نسخة))))"
+        },
+        {
+          "graph_id": "graph_article51_unwritten_contract",
+          "applies_to": "article51_unwritten_contract",
+          "node_map": "n1=اعتبار | n2=عقد | n3=قائم | n4=غير مكتوب | n5=إثبات | n6=عامل",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / \"عقد غير مكتوب\")\n   :ARG2 (n3 / قائم)\n   :consequence (n5 / إثبات\n                   :ARG0 (n6 / عامل)\n                   :ARG1 (n7 / and :op1 (n7a / \"عقد العمل\") :op2 (n7b / حقوق))\n                   :manner (n8 / \"جميع طرق الإثبات\")\n                   :mod (n9 / \"للعامل وحده\")))"
+        },
+        {
+          "graph_id": "graph_article51_gov_appointment",
+          "applies_to": "article51_gov_appointment",
+          "node_map": "n1=اعتبار | n2=قرار تعيين | n3=عقد | n4=عمال الحكومة",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / or\n            :op1 (n2a / \"قرار التعيين\")\n            :op2 (n2b / \"أمر التعيين\")\n            :ARG0 (n2c / \"جهة مختصة\"))\n   :ARG2 (n3 / \"عقد العمل\")\n   :ARG0 (n4 / and\n            :op1 (n4a / \"عمال الحكومة\")\n            :op2 (n4b / \"المؤسسات العامة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "52_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article52_LL",
+          "applies_to": "article52_LL",
+          "node_map": "n1=يجب | n2=عقد العمل | n3=اسم صاحب العمل | n4=اسم العامل | n5=أجر | n6=نوع العمل | n7=تاريخ | n8=مدة",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / \"عقد العمل\"\n            :consist-of (n0 / and\n                           :op1 (n3 / and :op1 (n3a / \"اسم صاحب العمل\") :op2 (n3b / مكانه))\n                           :op2 (n4 / and\n                                    :op1 (n4a / \"اسم العامل\")\n                                    :op2 (n4b / جنسيته)\n                                    :op3 (n4c / \"ما يلزم لإثبات شخصيته\"))\n                           :op3 (n5 / \"أجر متفق عليه\")\n                           :op4 (n6 / and :op1 (n6a / \"نوع العمل\") :op2 (n6b / مكانه))\n                           :op5 (n7 / \"تاريخ الالتحاق\")\n                           :op6 (n8 / مدة :condition (n8a / \"إذا كان محدد المدة\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "53_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article53_probation_obligation",
+          "applies_to": "article53_obligation",
+          "node_map": "n1=يجب | n2=فترة تجربة | n3=نص صريح | n4=عقد | n5=90 يوماً",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / \"فترة التجربة\"\n            :mod (n3 / نص :mod (n3a / صريح) :location (n4 / \"عقد العمل\"))\n            :mod (n3b / تحديد :mod (n3c / بوضوح))\n            :duration (n5 / \"لا تزيد على تسعين يوماً\"))\n   :mod (n6 / استثناء\n            :ARG1 (n7 / and\n                     :op1 (n7a / \"إجازة عيد الفطر\")\n                     :op2 (n7b / \"إجازة عيد الأضحى\")\n                     :op3 (n7c / \"إجازة مرضية\"))))"
+        },
+        {
+          "graph_id": "graph_article53_termination_entitlement",
+          "applies_to": "article53_entitlement",
+          "node_map": "n1=يكون | n2=كل طرف | n3=حق إنهاء | n4=فترة التجربة",
+          "amr_code": "(n1 / يكون\n   :ARG0 (n2 / \"كل طرف\")\n   :ARG1 (n3 / حق\n            :ARG1 (n4 / إنهاء :ARG1 (n5 / \"عقد العمل\")))\n   :time (n6 / \"خلال فترة التجربة\")\n   :condition (n7 / عدم\n                 :ARG0-of (n8 / تضمين\n                             :ARG1 (n9 / \"عقد العمل\")\n                             :ARG2 (n10 / نص\n                                      :topic (n10a / إعطاء\n                                                :ARG1 (n11 / حق)\n                                                :ARG2 (n12 / أحدهما))))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "54_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article54_one_probation",
+          "applies_to": "article54_prohibition",
+          "node_map": "n1=حظر | n2=صاحب عمل | n3=تجربة | n4=أكثر من مرة | n5=استثناء اتفاق",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب عمل واحد\")\n   :ARG1 (n3 / وضع\n            :ARG1 (n4 / عامل)\n            :ARG2 (n5 / \"تجربة\")\n            :quant (n6 / \"أكثر من مرة واحدة\"))\n   :exception (n7 / اتفاق\n                 :ARG0 (n8 / طرفا_عقد)\n                 :ARG1 (n9 / \"فترة تجربة ثانية\"\n                           :duration (n9a / \"لا تتجاوز تسعين يوماً\")\n                           :condition (n9b / مهنة :mod (n9c / \"أخرى أو عمل آخر\")))))"
+        },
+        {
+          "graph_id": "graph_article54_no_compensation",
+          "applies_to": "article54_no_compensation",
+          "node_map": "n1=لا يستحق | n2=أي طرف | n3=تعويض | n4=إنهاء خلال تجربة",
+          "amr_code": "(n1 / عدم\n   :ARG0-of (n2 / استحقاق\n               :ARG0 (n3 / or :op1 (n3a / طرف) :op2 (n3b / عامل))\n               :ARG1 (n4 / or\n                        :op1 (n4a / تعويض)\n                        :op2 (n4b / \"مكافأة نهاية خدمة\")))\n   :condition (n5 / إنهاء\n                 :ARG1 (n6 / \"عقد العمل\")\n                 :time (n7 / \"خلال فترة التجربة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "55_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article55_expiry",
+          "applies_to": "article55_expiry",
+          "node_map": "n1=ينتهي | n2=عقد محدد المدة | n3=انقضاء مدة | n4=تجديد إذا استمر",
+          "amr_code": "(n1 / ينتهي\n   :ARG1 (n2 / \"عقد العمل المحدد المدة\")\n   :time (n3 / انقضاء :ARG1 (n3a / مدة :poss n2))\n   :consequence (n4 / تجديد\n                   :condition (n5 / استمرار\n                                 :ARG0 (n6 / طرفان)\n                                 :ARG1 (n7 / تنفيذ))\n                   :ARG2 (n8 / \"مدة غير محددة\")\n                   :mod (n9 / \"مراعاة المادة السابعة والثلاثين للسعوديين\")))"
+        },
+        {
+          "graph_id": "graph_article55_renewal_conversion",
+          "applies_to": "article55_renewal_conversion",
+          "node_map": "n1=تحول | n2=عقد | n3=غير محدد | n4=تجديد مرتان | n5=ثلاث سنوات",
+          "amr_code": "(n1 / تحول\n   :ARG1 (n2 / \"عقد العمل\")\n   :ARG2 (n3 / \"عقد غير محدد المدة\")\n   :condition (n4 / and\n                 :op1 (n5 / استمرار :ARG0 (n6 / طرفان))\n                 :op2 (n7 / or\n                        :op1 (n7a / تجديد :quant (>= 2) :mod متتالي)\n                        :op2 (n7b / بلوغ\n                                :ARG1 (n8 / مدة :quant 3 :unit سنوات)\n                                :ARG2 (n9 / \"المدة الأصلية مع التجديد\")\n                                :mod (n10 / \"أيهما أقل\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "56_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article56_LL",
+          "applies_to": "article56_LL",
+          "node_map": "n1=اعتبار | n2=مدة تجديد | n3=امتداد مدة أصلية | n4=حقوق العامل",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / \"مدة التجديد\")\n   :ARG2 (n3 / امتداد :ARG1 (n4 / \"المدة الأصلية\"))\n   :purpose (n5 / تحديد\n               :ARG1 (n6 / حقوق :beneficiary (n7 / عامل))\n               :condition (n8 / دخول :ARG1 (n9 / \"مدة الخدمة\") :ARG2 (n10 / حساب))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "57_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article57_LL",
+          "applies_to": "article57_LL",
+          "node_map": "n1=ينتهي | n2=عقد عمل معين | n3=إنجاز العمل",
+          "amr_code": "(n1 / ينتهي\n   :ARG1 (n2 / \"عقد العمل\" :purpose (n2a / \"القيام بعمل معين\"))\n   :time (n3 / إنجاز :ARG1 (n4 / \"العمل المتفق عليه\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "58_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article58_LL",
+          "applies_to": "article58_LL",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=نقل عامل | n4=ضرر جسيم | n5=لا سبب مشروع",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / نقل\n            :ARG0 n2\n            :ARG1 (n4 / عامل)\n            :ARG2 (n5 / \"مكان آخر\" :mod (n5a / \"يقتضي تغيير محل الإقامة\")))\n   :condition (n6 / and\n                 :op1 (n7 / لحوق :ARG1 (n8 / ضرر :mod (n8a / جسيم)) :ARG2 n4)\n                 :op2 (n9 / عدم :ARG0-of (n10 / سبب :mod (n10a / مشروع)))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "59_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article59_LL",
+          "applies_to": "article59_LL",
+          "node_map": "n1=حظر | n2=نقل | n3=أجر شهري | n4=فئة أخرى | n5=موافقة كتابية | n6=حقوق مكتسبة",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / نقل\n            :ARG1 (n3 / عامل :mod (n3a / \"أجر شهري\"))\n            :ARG2 (n4 / فئة\n                     :mod (n4a / or\n                              :op1 \"يومية\" :op2 \"أسبوعية\" :op3 \"قطعة\" :op4 \"ساعة\")))\n   :condition (n5 / عدم\n                 :ARG0-of (n6 / موافقة\n                             :ARG0 (n7 / عامل)\n                             :mod (n6a / كتابية)))\n   :mod (n8 / \"عدم الإخلال بالحقوق المكتسبة عن الأجر الشهري\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "60_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article60_different_work_prohibition",
+          "applies_to": "article60_LL",
+          "node_map": "n1=حظر | n2=تكليف | n3=عامل | n4=عمل مختلف جوهرياً | n5=موافقة كتابية | n6=30 يوماً استثناء",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / تكليف\n            :ARG1 (n3 / عامل)\n            :ARG2 (n4 / عمل\n                     :mod (n4a / مختلف\n                               :mod (n4b / جوهري)\n                               :ARG1 (n4c / \"العمل المتفق عليه\"))))\n   :condition (n5 / عدم :ARG0-of (n6 / موافقة :ARG0 n3 :mod (n6a / كتابية)))\n   :exception (n7 / and\n                 :op1 (n7a / \"حالات ضرورة\" :cause (n7b / \"ظروف عارضة\"))\n                 :op2 (n7c / مدة :quant (n7d / \"لا تتجاوز ثلاثين يوماً\") :frequency (n7e / \"في السنة\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "61_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article61_forced_labor_prohibition",
+          "applies_to": "article61_forced_labor",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=امتناع عن سخرة | n4=عدم احتجاز أجر | n5=معاملة باحترام",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n0 / and\n            :op1 (n3 / امتناع\n                    :ARG1 (n3a / تشغيل :ARG1 (n4 / عامل) :mod (n3b / سخرة)))\n            :op2 (n5 / امتناع\n                    :ARG1 (n5a / احتجاز\n                              :ARG1 (n6 / أجر :poss n4)\n                              :mod (n5b / \"بدون سند قضائي\")))\n            :op3 (n7 / معاملة\n                    :ARG1 n4\n                    :mod (n7a / \"باحترام لائق\"))\n            :op4 (n8 / امتناع\n                    :ARG1 (n8a / or\n                              :op1 (n8b / قول)\n                              :op2 (n8c / فعل))\n                    :ARG2 (n9 / \"مساس بكرامة العامل أو دينه\"))))"
+        },
+        {
+          "graph_id": "graph_article61_rights_time",
+          "applies_to": "article61_rights_time",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=وقت لازم | n4=ممارسة حقوق | n5=بلا خصم أجر",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إعطاء\n            :ARG1 (n4 / عمال)\n            :ARG2 (n5 / وقت\n                     :mod (n5a / لازم)\n                     :purpose (n6 / \"ممارسة حقوقهم النظامية\"))\n            :mod (n7 / \"دون تنزيل من الأجور\")))"
+        },
+        {
+          "graph_id": "graph_article61_authority_facilitation",
+          "applies_to": "article61_authority_facilitation",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=تسهيل | n4=مهام موظفين مختصين",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / تسهيل\n            :ARG1 (n4 / مهام\n                     :poss (n5 / \"موظفو الجهات المختصة\")\n                     :topic (n6 / \"تطبيق أحكام النظام\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "62_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article62_LL",
+          "applies_to": "article62_LL",
+          "node_map": "n1=يستحق | n2=عامل | n3=أجر مدة | n4=حضر | n5=سبب صاحب العمل",
+          "amr_code": "(n1 / يستحق\n   :ARG0 (n2 / عامل\n            :ARG0-of (n4 / حضور :ARG1 \"وقت العمل المحدد\"))\n   :ARG1 (n3 / أجر :ARG1 (n3a / مدة :mod (n3b / \"لا يؤدي فيها العمل\")))\n   :condition (n5 / سبب\n                 :ARG1 (n6 / منع :ARG1 n2 :ARG2 (n7 / عمل))\n                 :ARG0 (n8 / \"صاحب العمل\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "63_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article63_LL",
+          "applies_to": "article63_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=منع | n4=مواد محرمة | n5=أماكن العمل | n6=عقوبات",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / or\n            :op1 (n2a / \"صاحب العمل\")\n            :op2 (n2b / وكيله)\n            :op3 (n2c / \"شخص ذو سلطة على العمال\"))\n   :ARG1 (n3 / منع\n            :ARG1 (n4 / دخول\n                     :ARG1 (n5 / مواد :mod (n5a / \"محرمة شرعاً\"))\n                     :ARG2 (n6 / \"أماكن العمل\")))\n   :consequence (n7 / تطبيق\n                   :ARG1 (n8 / عقوبات :mod (n8a / \"نظامية وشرعية\"))\n                   :ARG0 (n9 / or\n                            :op1 (n9a / \"من وجدت لديه\")\n                            :op2 (n9b / \"من تعاطاها\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "64_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article64_service_certificate",
+          "applies_to": "article64_service_certificate",
+          "node_map": "n1=يلزم | n2=صاحب العمل | n3=شهادة خدمة | n4=مجاناً | n5=انتهاء عقد",
+          "amr_code": "(n1 / يلزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إعطاء\n            :ARG0 n2\n            :ARG1 (n4 / \"شهادة خدمة\"\n                     :consist-of (n0 / and\n                                    :op1 (n4a / \"تاريخ الالتحاق\")\n                                    :op2 (n4b / \"تاريخ الانتهاء\")\n                                    :op3 (n4c / مهنة)\n                                    :op4 (n4d / \"أجر أخير\"))\n                     :mod (n5 / \"بدون مقابل\"))\n            :condition (n6 / طلب :ARG0 (n7 / عامل)))\n   :time (n8 / \"انتهاء عقد العمل\"))"
+        },
+        {
+          "graph_id": "graph_article64_documents_return",
+          "applies_to": "article64_documents_return",
+          "node_map": "n1=يلزم | n2=صاحب العمل | n3=إعادة | n4=وثائق | n5=شهادات | n6=عامل",
+          "amr_code": "(n1 / يلزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إعادة\n            :ARG0 n2\n            :ARG1 (n4 / and\n                     :op1 (n4a / شهادات)\n                     :op2 (n4b / وثائق))\n            :ARG2 (n5 / عامل))\n   :time (n6 / \"انتهاء عقد العمل\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "65_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article65_LL",
+          "applies_to": "article65_LL",
+          "node_map": "n1=يجب | n2=عامل | n3=إنجاز العمل | n4=عناية بممتلكات | n5=سلوك | n6=إسعاف | n7=فحص | n8=أسرار",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / عامل)\n   :ARG1 (n0 / and\n            :op1 (n3 / إنجاز\n                    :ARG1 (n3a / عمل)\n                    :manner (n3b / \"وفق أصول المهنة وتعليمات صاحب العمل\")\n                    :condition (n3c / عدم :ARG0-of (n3d / مخالفة :ARG1 (n3e / \"عقد أو نظام أو آداب\"))))\n            :op2 (n4 / عناية\n                    :ARG1 (n4a / and\n                              :op1 آلات :op2 أدوات :op3 مهمات :op4 خامات)\n                    :mod (n4b / \"ملكية صاحب العمل\"))\n            :op3 (n5 / التزام :ARG1 (n5a / \"حسن السلوك والأخلاق أثناء العمل\"))\n            :op4 (n6 / تقديم\n                    :ARG1 (n6a / \"عون ومساعدة\")\n                    :mod (n6b / \"دون أجر إضافي\")\n                    :condition (n6c / and :op1 كوارث :op2 أخطار))\n            :op5 (n7 / خضوع :ARG1 (n7a / \"فحوص طبية\" :mod (n7b / \"بطلب صاحب العمل\")))\n            :op6 (n8 / حفظ :ARG1 (n8a / and :op1 (n8b / \"أسرار فنية\") :op2 (n8c / تجارية) :op3 صناعية)))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "66_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article66_LL",
+          "applies_to": "article66_LL",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=جزاءات تأديبية | n4=إنذار | n5=غرامة | n6=حرمان | n7=إيقاف | n8=فصل",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / توقيع\n            :ARG1 (n4 / \"جزاء تأديبي\"\n                     :mod (n5 / or\n                              :op1 (n5a / إنذار)\n                              :op2 (n5b / غرامة)\n                              :op3 (n5c / \"حرمان من علاوة\" :duration (n5d / \"لا تزيد على سنة\"))\n                              :op4 (n5e / \"تأجيل ترقية\" :duration (n5f / \"لا تزيد على سنة\"))\n                              :op5 (n5g / \"إيقاف عن العمل مع الحرمان من الأجر\")\n                              :op6 (n5h / فصل :condition (n5i / \"الحالات المقررة في النظام\"))))\n            :ARG2 (n6 / عامل)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "67_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article67_LL",
+          "applies_to": "article67_LL",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=جزاء غير وارد | n4=نظام | n5=لائحة",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / توقيع\n            :ARG1 (n4 / جزاء\n                     :mod (n4a / غير\n                               :ARG1 (n4b / وارد\n                                        :location (n5 / or\n                                                     :op1 (n5a / \"هذا النظام\")\n                                                     :op2 (n5b / \"لائحة تنظيم العمل\")))))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "68_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article68_LL",
+          "applies_to": "article68_LL",
+          "node_map": "n1=حظر | n2=تشديد جزاء | n3=تكرار مخالفة | n4=180 يوماً | n5=إبلاغ",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / تشديد\n            :ARG1 (n3 / جزاء)\n            :condition (n4 / تكرار :ARG1 (n5 / مخالفة)))\n   :condition (n6 / انقضاء\n                 :ARG1 (n7 / مدة :quant 180 :unit يوم)\n                 :source (n8 / \"تاريخ إبلاغ العامل بالجزاء السابق\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "69_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article69_accusation_limit",
+          "applies_to": "article69_accusation_limit",
+          "node_map": "n1=حظر | n2=اتهام | n3=عامل | n4=مخالفة | n5=30 يوماً | n6=كشف",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / اتهام\n            :ARG1 (n3 / عامل)\n            :ARG2 (n4 / مخالفة))\n   :condition (n5 / مضي\n                 :ARG1 (n6 / مدة :quant (> 30) :unit يوم)\n                 :source (n7 / \"كشف المخالفة\")))"
+        },
+        {
+          "graph_id": "graph_article69_penalty_limit",
+          "applies_to": "article69_penalty_limit",
+          "node_map": "n1=حظر | n2=توقيع جزاء | n3=30 يوماً | n4=انتهاء تحقيق",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / توقيع :ARG1 (n3 / \"جزاء تأديبي\"))\n   :condition (n4 / مضي\n                 :ARG1 (n5 / مدة :quant (> 30) :unit يوم)\n                 :source (n6 / \"انتهاء التحقيق في المخالفة وثبوتها\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "70_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article70_outside_work",
+          "applies_to": "article70_outside_work",
+          "node_map": "n1=حظر | n2=جزاء | n3=فعل خارج العمل | n4=إلا إذا متصل بالعمل",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / توقيع :ARG1 (n3 / \"جزاء تأديبي\"))\n   :ARG2 (n4 / فعل :location (n5 / \"خارج مكان العمل\"))\n   :exception (n6 / اتصال :ARG0 n4 :ARG1 (n7 / or :op1 عمل :op2 (n7a / \"صاحب العمل\") :op3 (n7b / مدير))))"
+        },
+        {
+          "graph_id": "graph_article70_fine_limits",
+          "applies_to": "article70_fine_limits",
+          "node_map": "n1=حظر | n2=غرامة تزيد على 5 أيام | n3=جزاء مزدوج | n4=اقتطاع فوق 5 أيام | n5=إيقاف فوق 5 أيام",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n0 / and\n            :op1 (n2 / غرامة :quant (> 5) :unit \"أجر أيام\" :ARG2 (n2a / \"مخالفة واحدة\"))\n            :op2 (n3 / توقيع :quant (> 1) :unit جزاء :ARG2 (n3a / \"مخالفة واحدة\"))\n            :op3 (n4 / اقتطاع :quant (> 5) :unit \"أجر أيام\" :frequency (n4a / شهر))\n            :op4 (n5 / إيقاف :quant (> 5) :unit يوم :frequency (n5a / شهر))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "71_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article71_LL",
+          "applies_to": "article71_LL",
+          "node_map": "n1=حظر | n2=توقيع جزاء | n3=إبلاغ كتابي | n4=استجواب | n5=دفاع | n6=توثيق",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / توقيع :ARG1 (n3 / \"جزاء تأديبي\"))\n   :condition (n4 / عدم\n                 :ARG0-of (n5 / and\n                             :op1 (n5a / إبلاغ :ARG1 (n6 / عامل) :manner (n6a / كتابة) :ARG2 (n6b / \"ما نسب إليه\"))\n                             :op2 (n5b / استجواب :ARG0 n6)\n                             :op3 (n5c / تحقيق :ARG1 (n7 / دفاع :poss n6))\n                             :op4 (n5d / إثبات :ARG1 (n8 / محضر) :location (n9 / ملف :poss n6))))\n   :exception (n10 / \"مخالفة بسيطة\" :mod (n10a / \"جزاء لا يتعدى الإنذار أو غرامة يوم\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "72_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article72_notification",
+          "applies_to": "article72_obligation",
+          "node_map": "n1=يجب | n2=إبلاغ | n3=عامل | n4=قرار جزاء | n5=كتابة",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / إبلاغ\n            :ARG1 (n3 / عامل)\n            :ARG2 (n4 / \"قرار توقيع الجزاء\")\n            :manner (n5 / كتابة))\n   :condition (n6 / امتناع\n                 :ARG0 n3\n                 :ARG1 (n7 / استلام))\n   :manner (n8 / إرسال\n              :manner (n8a / \"كتاب مسجل\")\n              :ARG2 (n9 / عنوان :location (n10 / ملف :poss n3))))"
+        },
+        {
+          "graph_id": "graph_article72_appeal_right",
+          "applies_to": "article72_entitlement",
+          "node_map": "n1=حق | n2=عامل | n3=اعتراض | n4=15 يوماً | n5=هيئة تسوية",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / اعتراض\n            :ARG1 (n4 / قرار :ARG1 (n5 / \"توقيع جزاء\")))\n   :time (n6 / \"خمسة عشر يوماً\" :mod (n6a / \"عدا العطل الرسمية\")\n            :source (n7 / \"تاريخ الإبلاغ بالقرار\"))\n   :ARG2 (n8 / \"هيئة تسوية الخلافات العمالية\")\n   :consequence (n9 / إصدار\n                   :ARG0 n8\n                   :ARG1 (n10 / قرار)\n                   :time (n11 / \"ثلاثون يوماً\"\n                             :source (n12 / \"تسجيل الاعتراض\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "73_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article73_recording",
+          "applies_to": "article73_obligation",
+          "node_map": "n1=يجب | n2=كتابة غرامات | n3=سجل خاص | n4=بيانات",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / كتابة\n            :ARG1 (n3 / غرامات :ARG0-of (n3a / توقيع :ARG2 (n3b / عمال)))\n            :location (n4 / \"سجل خاص\")\n            :consist-of (n5 / and\n                           :op1 (n5a / اسم :poss (n5b / عامل))\n                           :op2 (n5c / \"مقدار أجر\")\n                           :op3 (n5d / \"مقدار الغرامة\")\n                           :op4 (n5e / سبب)\n                           :op5 (n5f / تاريخ))))"
+        },
+        {
+          "graph_id": "graph_article73_disposal_prohibition",
+          "applies_to": "article73_prohibition",
+          "node_map": "n1=حظر | n2=تصرف بغرامات | n3=إلا لمنفعة عمال | n4=موافقة وزارة",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / تصرف :ARG1 (n3 / غرامات))\n   :exception (n4 / منفعة\n                 :beneficiary (n5 / \"عمال المنشأة\")\n                 :condition (n6 / موافقة :ARG0 (n7 / وزارة))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "74_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article74_termination_cases",
+          "applies_to": "article74_LL",
+          "node_map": "n1=ينتهي | n2=عقد العمل | n3=اتفاق | n4=انتهاء مدة | n5=إرادة طرف | n6=سن التقاعد | n7=قوة قاهرة",
+          "amr_code": "(n1 / ينتهي\n   :ARG1 (n2 / \"عقد العمل\")\n   :condition (n3 / or\n                 :op1 (n3a / اتفاق\n                          :ARG0 (n4 / طرفان)\n                          :condition (n4a / موافقة :ARG0 (n4b / عامل) :mod (n4c / كتابية)))\n                 :op2 (n3b / انتهاء\n                          :ARG1 (n5 / مدة :mod (n5a / محددة))\n                          :condition (n5b / عدم :ARG0-of (n5c / تجديد)))\n                 :op3 (n3c / إرادة :ARG0 (n6 / \"أحد الطرفين\") :ARG2 (n6a / \"عقد غير محدد\"))\n                 :op4 (n3d / بلوغ\n                          :ARG1 (n7 / \"سن التقاعد\"\n                                   :mod (n7a / or\n                                            :op1 (n7b / \"60 سنة للعمال\")\n                                            :op2 (n7c / \"55 سنة للعاملات\"))))\n                 :op5 (n3e / \"قوة قاهرة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "75_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article75_LL",
+          "applies_to": "article75_LL",
+          "node_map": "n1=يجوز | n2=طرف | n3=إنهاء عقد | n4=سبب مشروع | n5=إشعار | n6=30 أو 15 يوماً",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / طرف :mod (n2a / \"أي من الطرفين\"))\n   :ARG1 (n3 / إنهاء :ARG1 (n4 / \"عقد غير محدد المدة\"))\n   :condition (n5 / سبب :mod (n5a / مشروع) :mod (n5b / مبيّن))\n   :manner (n6 / إشعار\n              :ARG0 n2\n              :ARG1 (n7 / \"الطرف الآخر\")\n              :manner (n8 / كتابة)\n              :time (n9 / or\n                       :op1 (n9a / \"30 يوماً\" :condition (n9b / \"أجر شهري\"))\n                       :op2 (n9c / \"15 يوماً\" :condition (n9d / \"غير الشهري\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "76_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article76_LL",
+          "applies_to": "article76_LL",
+          "node_map": "n1=يلزم | n2=طرف منهٍ | n3=تعويض | n4=أجر مدة الإشعار | n5=عدم مراعاة مدة",
+          "amr_code": "(n1 / يلزم\n   :ARG0 (n2 / \"الطرف الذي أنهى العقد\")\n   :ARG1 (n3 / دفع\n            :ARG0 n2\n            :ARG1 (n4 / تعويض\n                     :equiv (n5 / أجر :ARG1 (n6 / \"مدة الإشعار أو المتبقي منها\")))\n            :ARG2 (n7 / \"الطرف الآخر\"))\n   :condition (n8 / عدم :ARG0-of (n9 / مراعاة :ARG1 (n10 / \"مدة الإشعار\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "77_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article77_LL",
+          "applies_to": "article77_LL",
+          "node_map": "n1=حق | n2=طرف متضرر | n3=تعويض | n4=هيئة تسوية | n5=إنهاء غير مشروع",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / طرف\n            :ARG0-of (n2a / إصابة :ARG1 (n2b / ضرر)))\n   :ARG1 (n3 / تعويض\n            :ARG0 (n4 / \"هيئة تسوية الخلافات العمالية\")\n            :consider (n5 / and\n                         :op1 (n5a / \"أضرار مادية\")\n                         :op2 (n5b / \"أضرار أدبية\")\n                         :op3 (n5c / \"ظروف الإنهاء\")))\n   :condition (n6 / إنهاء\n                 :ARG1 (n7 / \"عقد العمل\")\n                 :manner (n8 / سبب :mod (n8a / \"غير مشروع\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "78_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article78_reinstatement_right",
+          "applies_to": "article78_LL",
+          "node_map": "n1=يجوز | n2=عامل مفصول | n3=طلب إعادة | n4=فصل بغير سبب مشروع | n5=هيئة تسوية",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / عامل\n            :ARG0-of (n3 / فصل\n                        :mod (n3a / \"بغير سبب مشروع\")))\n   :ARG1 (n4 / طلب\n            :ARG1 (n5 / إعادة :ARG2 (n6 / عمل)))\n   :manner (n7 / نظر\n              :ARG1 n4\n              :ARG0 (n8 / \"هيئات تسوية الخلافات العمالية\")\n              :based-on (n9 / and\n                           :op1 (n9a / \"أحكام النظام\")\n                           :op2 (n9b / \"لائحة المرافعات\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "79_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article79_death_incapacity",
+          "applies_to": "article79_death_incapacity",
+          "node_map": "n1=لا ينقضي | n2=عقد | n3=وفاة صاحب العمل | n4=ينتهي | n5=وفاة أو عجز عامل",
+          "amr_code": "(n1 / لا_ينقضي\n   :ARG1 (n2 / \"عقد العمل\")\n   :ARG2 (n3 / وفاة :ARG0 (n4 / \"صاحب العمل\"))\n   :exception (n5 / \"مراعاة شخصية صاحب العمل في إبرام العقد\"))\n(n6 / ينتهي\n   :ARG1 n2\n   :condition (n7 / or\n                 :op1 (n7a / وفاة :ARG0 (n8 / عامل))\n                 :op2 (n7b / عجز :ARG0 n8 :ARG1 (n9 / \"أداء عمله\")))\n   :manner (n10 / شهادة :mod (n10a / طبية) :ARG0 (n11 / \"جهة صحية مخولة\")))"
+        },
+        {
+          "graph_id": "graph_article79_resignation",
+          "applies_to": "article79_resignation",
+          "node_map": "n1=يعد | n2=طلب استقالة | n3=مقبول | n4=30 يوماً | n5=بلا رد | n6=تأجيل 60 يوم",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / \"طلب استقالة\")\n   :ARG2 (n3 / مقبول)\n   :condition (n4 / مضي\n                 :ARG1 (n5 / مدة :quant 30 :unit يوم)\n                 :mod (n5a / \"دون رد من صاحب العمل\")))\n(n6 / يجوز\n   :ARG0 (n7 / \"صاحب العمل\")\n   :ARG1 (n8 / تأجيل\n            :ARG1 (n9 / قبول)\n            :duration (n10 / \"لا تزيد على 60 يوماً\"))\n   :condition (n11 / \"اقتضاء مصلحة العمل\")\n   :manner (n12 / \"إيضاح مسبب مكتوب للعامل\"))\n(n13 / يجوز\n   :ARG0 (n14 / عامل)\n   :ARG1 (n15 / عدول :ARG1 (n2a / \"طلب الاستقالة\"))\n   :time (n16 / \"خلال سبعة أيام\" :source (n17 / \"تاريخ التقديم\"))\n   :condition (n18 / عدم :ARG0-of (n19 / قبول :ARG0 (n20 / \"صاحب العمل\"))))\n(n21 / يستحق\n   :ARG0 (n14a / عامل :ARG0-of (n22 / انتهاء :ARG1 (n23 / \"عقد العمل\") :cause (n24 / استقالة)))\n   :ARG1 (n25 / \"جميع حقوقه النظامية\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "80_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article80_dismissal_prohibition",
+          "applies_to": "article80_prohibition",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=فسخ العقد | n4=بلا مكافأة أو إشعار | n5=حالات استثناء",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / فسخ\n            :ARG1 (n4 / \"عقد العمل\")\n            :mod (n5 / and\n                    :op1 \"بدون مكافأة\"\n                    :op2 \"بدون إشعار\"\n                    :op3 \"بدون تعويض\"))\n   :exception (n6 / حالات\n                 :consist-of (n7 / and\n                                :op1 (n7a / اعتداء :ARG0 (n8 / عامل) :ARG1 (n9 / or :op1 \"صاحب العمل\" :op2 مدير :op3 رئيس))\n                                :op2 (n7b / إخلال :ARG0 n8 :ARG1 (n10 / \"التزامات جوهرية\"))\n                                :op3 (n7c / \"سلوك سيئ أو عمل مخل بالشرف\")\n                                :op4 (n7d / فعل :mod (n7e / عمدي) :purpose (n7f / \"إلحاق خسارة\"))\n                                :op5 (n7g / تزوير :purpose (n7h / \"الحصول على العمل\"))\n                                :op6 (n7i / \"تحت الاختبار\")\n                                :op7 (n7j / غياب\n                                         :quant (n7k / or\n                                                   :op1 (n7l / \"> 20 يوماً/سنة\")\n                                                   :op2 (n7m / \"> 10 أيام متتالية\")))\n                                :op8 (n7n / \"استغلال مركز وظيفي\")\n                                :op9 (n7o / \"إفشاء أسرار صناعية أو تجارية\")))\n   :mod (n11 / شرط\n            :ARG1 (n12 / إتاحة\n                      :ARG1 (n13 / فرصة)\n                      :beneficiary n8\n                      :purpose (n14 / إبداء :ARG1 \"أسباب المعارضة\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "81_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article81_worker_leave_right",
+          "applies_to": "article81_LL",
+          "node_map": "n1=يحق | n2=عامل | n3=ترك العمل | n4=بدون إشعار | n5=مع حقوق | n6=حالات مشروعة",
+          "amr_code": "(n1 / يحق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / ترك\n            :ARG1 (n4 / عمل)\n            :mod (n5 / \"بدون إشعار\")\n            :mod (n6 / \"مع الاحتفاظ بجميع الحقوق النظامية\"))\n   :condition (n7 / or\n                 :op1 (n7a / \"إخلال صاحب العمل بالتزاماته العقدية أو النظامية\")\n                 :op2 (n7b / \"غش صاحب العمل وقت التعاقد\")\n                 :op3 (n7c / \"تكليف بعمل مختلف جوهرياً دون رضا\")\n                 :op4 (n7d / اعتداء\n                          :ARG0 (n8 / or :op1 \"صاحب العمل\" :op2 أسرته :op3 مدير)\n                          :mod (n8a / عنف)\n                          :ARG2 (n9 / or :op1 عامل :op2 (n9a / \"أسرة العامل\")))\n                 :op5 (n7e / معاملة :mod (n7f / or :op1 قسوة :op2 جور :op3 إهانة))\n                 :op6 (n7g / خطر :mod (n7h / جسيم) :mod (n7i / \"يهدد سلامة العامل أو صحته\")\n                         :condition (n7j / علم :ARG0 (n10 / \"صاحب العمل\") :mod (n7k / \"لم يتخذ إجراء\")))\n                 :op7 (n7l / \"دفع العامل ظاهرياً لإنهاء العقد بتصرفات صاحب العمل\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "82_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article82_illness_dismissal_prohibition",
+          "applies_to": "article82_prohibition",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=إنهاء خدمة | n4=بسبب مرض | n5=قبل استنفاذ إجازة",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إنهاء\n            :ARG1 (n4 / خدمة :poss (n5 / عامل))\n            :cause (n6 / مرض))\n   :condition (n7 / عدم\n                 :ARG0-of (n8 / استنفاذ\n                             :ARG0 n5\n                             :ARG1 (n9 / \"مدد الإجازة المحددة في النظام\"))))"
+        },
+        {
+          "graph_id": "graph_article82_leave_combination",
+          "applies_to": "article82_entitlement",
+          "node_map": "n1=يحق | n2=عامل | n3=وصل إجازة سنوية | n4=إجازة مرضية",
+          "amr_code": "(n1 / يحق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / طلب\n            :ARG1 (n4 / وصل\n                     :ARG1 (n5 / \"إجازة سنوية\")\n                     :ARG2 (n6 / \"إجازة مرضية\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "83_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article83_non_competition",
+          "applies_to": "article83_LL",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=اشتراط | n4=عدم منافسة | n5=عدم إفشاء أسرار | n6=سنتان",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / اشتراط\n            :ARG0 n2\n            :ARG1 (n4 / عامل)\n            :ARG2 (n5 / and\n                     :op1 (n5a / عدم :ARG0-of (n6 / منافسة :ARG1 n2))\n                     :op2 (n5b / عدم :ARG0-of (n7 / إفشاء :ARG1 (n8 / أسرار :poss n2)))))\n   :condition (n9 / or\n                 :op1 (n9a / معرفة :ARG0 (n10 / عامل) :ARG1 (n11 / \"عملاء صاحب العمل\"))\n                 :op2 (n9b / اطلاع :ARG0 n10 :ARG1 (n12 / \"أسرار العمل\")))\n   :mod (n13 / شروط_صحة\n            :consist-of (n14 / and\n                           :op1 (n14a / تحرير)\n                           :op2 (n14b / تحديد :mod (n14c / and :op1 زمان :op2 مكان :op3 \"نوع عمل\"))\n                           :op3 (n14d / \"قدر ضروري لحماية مصالح صاحب العمل المشروعة\")))\n   :duration (n15 / \"لا تزيد على سنتين\"\n               :source (n16 / \"انتهاء العلاقة بين الطرفين\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "84_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article84_end_of_service_reward",
+          "applies_to": "article84_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=مكافأة نهاية خدمة | n4=نصف شهر 5 سنوات | n5=شهر بعد 5 سنوات | n6=انتهاء علاقة",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / دفع\n            :ARG1 (n4 / مكافأة\n                     :ARG1 (n5 / \"مدة خدمة\")\n                     :manner (n6 / and\n                                :op1 (n6a / \"أجر نصف شهر عن كل سنة\"\n                                         :condition (n6b / \"السنوات الخمس الأولى\"))\n                                :op2 (n6c / \"أجر شهر عن كل سنة\"\n                                         :condition (n6d / \"السنوات التالية\"))))\n            :ARG2 (n7 / عامل))\n   :condition (n8 / انتهاء :ARG1 (n9 / \"علاقة العمل\"))\n   :mod (n10 / \"يتخذ الأجر الأخير أساساً للحساب\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "85_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article85_resignation_reward",
+          "applies_to": "article85_LL",
+          "node_map": "n1=يستحق | n2=عامل مستقيل | n3=مكافأة متدرجة | n4=ثلث 2-5 سنوات | n5=ثلثين 5-10 | n6=كاملة 10 فأكثر",
+          "amr_code": "(n1 / يستحق\n   :ARG0 (n2 / عامل :ARG0-of (n3 / استقالة))\n   :ARG1 (n4 / مكافأة\n            :quant (n5 / or\n                      :op1 (n5a / ثلث\n                               :condition (n5b / and\n                                             :op1 (n5c / \"خدمة لا تقل عن سنتين\")\n                                             :op2 (n5d / \"لا تزيد على خمس سنوات\")))\n                      :op2 (n5e / ثلثان\n                               :condition (n5f / and\n                                             :op1 (n5g / \"خدمة تزيد على خمس سنوات\")\n                                             :op2 (n5h / \"لم تبلغ عشر سنوات\")))\n                      :op3 (n5i / كاملة\n                               :condition (n5j / \"خدمة عشر سنوات فأكثر\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "86_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article86_commission_exclusion",
+          "applies_to": "article86_LL",
+          "node_map": "n1=يجوز | n2=اتفاق | n3=عدم احتساب عمولات | n4=أجر مكافأة | n5=عناصر متغيرة",
+          "amr_code": "(n1 / يجوز\n   :ARG1 (n2 / اتفاق\n            :ARG0 (n3 / طرفان)\n            :ARG1 (n4 / عدم\n                     :ARG0-of (n5 / احتساب\n                                  :ARG1 (n6 / and\n                                           :op1 عمولات\n                                           :op2 \"نسب مئوية من المبيعات\"\n                                           :op3 \"ما أشبه ذلك\")\n                                  :ARG2 (n7 / أجر\n                                          :purpose (n8 / تسوية\n                                                      :ARG1 (n9 / \"مكافأة نهاية الخدمة\"))))))\n   :mod (n10 / \"استثناء من المادة الثامنة\")\n   :condition (n11 / طبيعة\n                 :ARG1 (n6a / عناصر)\n                 :mod (n11a / \"قابلة للزيادة والنقص\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "87_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article87_force_majeure",
+          "applies_to": "article87_force_majeure",
+          "node_map": "n1=تستحق | n2=عامل | n3=مكافأة كاملة | n4=قوة قاهرة",
+          "amr_code": "(n1 / تستحق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / \"مكافأة كاملة\")\n   :condition (n4 / \"قوة قاهرة\"\n                 :mod (n4a / \"خارجة عن إرادته\")))"
+        },
+        {
+          "graph_id": "graph_article87_female_worker",
+          "applies_to": "article87_female_worker",
+          "node_map": "n1=تستحق | n2=عاملة | n3=مكافأة كاملة | n4=زواج | n5=وضع",
+          "amr_code": "(n1 / تستحق\n   :ARG0 (n2 / عاملة)\n   :ARG1 (n3 / \"مكافأة كاملة\")\n   :condition (n4 / إنهاء\n                 :ARG0 n2\n                 :ARG1 (n5 / \"عقد العمل\")\n                 :time (n6 / or\n                          :op1 (n6a / \"خلال ستة أشهر\" :source (n6b / \"تاريخ عقد الزواج\"))\n                          :op2 (n6c / \"خلال ثلاثة أشهر\" :source (n6d / \"تاريخ الوضع\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "88_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article88_employer_termination",
+          "applies_to": "article88_obligation",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=تصفية حقوق | n4=أسبوع | n5=أسبوعان",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / and\n            :op1 (n3a / دفع :ARG1 (n3b / أجر))\n            :op2 (n3c / تصفية :ARG1 (n3d / حقوق :beneficiary (n4a / عامل))))\n   :time (n5 / or\n            :op1 (n5a / \"خلال أسبوع\"\n                     :condition (n5b / \"إنهاء بقرار صاحب العمل\"))\n            :op2 (n5c / \"خلال أسبوعين\"\n                     :condition (n5d / \"إنهاء بإرادة العامل\"))))"
+        },
+        {
+          "graph_id": "graph_article88_deduction_right",
+          "applies_to": "article88_discretionary",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=حسم ديون | n4=مستحقات عامل",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / حسم\n            :ARG1 (n4 / دين :mod (n4a / \"مستحق بسبب العمل\"))\n            :ARG2 (n5 / مبالغ :beneficiary (n6 / عامل))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "89_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article89_LL",
+          "applies_to": "article89_LL",
+          "node_map": "n1=يجوز | n2=مجلس الوزراء | n3=وضع حد أدنى للأجور | n4=اقتراح الوزير",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"مجلس الوزراء\")\n   :ARG1 (n3 / وضع\n            :ARG1 (n4 / \"حد أدنى للأجور\"))\n   :condition (n5 / and\n                 :op1 (n5a / اقتضاء)\n                 :op2 (n5b / اقتراح :ARG0 (n6 / وزير))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "90_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article90_payment_obligation",
+          "applies_to": "article90_obligation",
+          "node_map": "n1=يجب | n2=دفع أجر | n3=عملة رسمية | n4=مكان العمل | n5=جداول زمنية",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / دفع\n            :ARG1 (n3 / and\n                     :op1 (n3a / أجر)\n                     :op2 (n3b / \"مبالغ مستحقة\"))\n            :manner (n4 / عملة :mod (n4a / \"رسمية للبلاد\"))\n            :location (n5 / \"مكان العمل\")\n            :time (n6 / \"ساعات العمل\")\n            :frequency (n7 / or\n                          :op1 (n7a / \"مرة كل أسبوع\" :mod (n7b / \"يوميون\"))\n                          :op2 (n7c / \"مرة في الشهر\" :mod (n7d / \"شهريون\"))\n                          :op3 (n7e / \"دفعة كل أسبوع\" :mod (n7f / \"قطعة > أسبوعين\")))))"
+        },
+        {
+          "graph_id": "graph_article90_bank_payment",
+          "applies_to": "article90_discretionary",
+          "node_map": "n1=يجوز | n2=دفع | n3=بنوك معتمدة | n4=موافقة عامل",
+          "amr_code": "(n1 / يجوز\n   :ARG1 (n2 / دفع\n            :manner (n3 / \"بنوك معتمدة في المملكة\"))\n   :condition (n4 / موافقة :ARG0 (n5 / عامل))\n   :mod (n6 / \"شرط ألا يتجاوز موعد الاستحقاق المواعيد المحددة\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "91_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article91_employer_deduction",
+          "applies_to": "article91_employer_right",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=اقتطاع | n4=خطأ العامل | n5=5 أيام شهرياً",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / اقتطاع\n            :ARG1 (n4 / مبلغ :purpose (n4a / إصلاح))\n            :ARG2 (n5 / أجر :poss (n6 / عامل))\n            :quant (n7 / \"لا يزيد على أجر خمسة أيام في كل شهر\"))\n   :condition (n8 / and\n                 :op1 (n8a / خطأ :ARG0 n6)\n                 :op2 (n8b / \"مخالفة تعليمات صاحب العمل\")\n                 :op3 (n8c / عدم :ARG0-of (n8d / \"خطأ الغير أو قوة قاهرة\"))))"
+        },
+        {
+          "graph_id": "graph_article91_worker_appeal",
+          "applies_to": "article91_worker_right",
+          "node_map": "n1=يجوز | n2=عامل | n3=تظلم | n4=هيئة تسوية | n5=15 يوماً",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / تظلم\n            :ARG1 (n4 / or\n                     :op1 (n4a / \"ما نسب إليه\")\n                     :op2 (n4b / \"تقدير التعويض\"))\n            :ARG2 (n5 / \"هيئة تسوية الخلافات العمالية\"))\n   :time (n6 / \"خمسة عشر يوم عمل\"\n            :source (n7 / \"تاريخ الإبلاغ\")))"
+        },
+        {
+          "graph_id": "graph_article91_restitution",
+          "applies_to": "article91_employer_obligation",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=رد مبلغ | n4=7 أيام | n5=حكم",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / رد\n            :ARG1 (n4 / مبلغ :mod (n4a / \"اقتطع دون وجه حق\"))\n            :ARG2 (n5 / عامل))\n   :time (n6 / \"سبعة أيام\"\n            :source (n7 / \"تاريخ صدور الحكم\"))\n   :condition (n8 / حكم :ARG1 \"عدم أحقية صاحب العمل\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "92_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article92_deduction_prohibition",
+          "applies_to": "article92_LL",
+          "node_map": "n1=حظر | n2=حسم | n3=أجر | n4=موافقة خطية | n5=حالات مستثناة",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / حسم\n            :ARG1 (n3 / مبلغ)\n            :ARG2 (n4 / أجور :poss (n5 / عامل)))\n   :condition (n6 / عدم :ARG0-of (n7 / موافقة :ARG0 n5 :mod (n7a / خطية)))\n   :exception (n8 / and\n                 :op1 (n8a / \"استرداد قروض\" :quant (n8b / \"لا يزيد على 10%\"))\n                 :op2 (n8c / \"اشتراكات التأمينات الاجتماعية\")\n                 :op3 (n8d / \"اشتراكات صندوق الادخار\")\n                 :op4 (n8e / \"أقساط مشروع مساكن\")\n                 :op5 (n8f / \"غرامات مخالفات\")\n                 :op6 (n8g / \"دين بحكم قضائي\" :quant (n8h / \"لا يزيد على ربع الأجر\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "93_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article93_LL",
+          "applies_to": "article93_LL",
+          "node_map": "n1=حظر | n2=حسم | n3=فوق 50% | n4=استثناء هيئة | n5=لا يعطى فوق 75%",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / حسم\n            :ARG1 (n3 / نسبة :quant (n93a / \"أكثر من 50\") :unit \"%\")\n            :ARG2 (n4 / أجر :poss (n5 / عامل)))\n   :exception (n6 / إثبات\n                 :ARG0 (n7 / \"هيئة تسوية الخلافات العمالية\")\n                 :ARG1 (n8 / \"إمكانية الزيادة في الحسم\"))\n   :constraint (n9 / \"لا يعطى أكثر من ثلاثة أرباع الأجر مهما كان الأمر\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "94_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article94_worker_complaint",
+          "applies_to": "article94_entitlement",
+          "node_map": "n1=يجوز | n2=عامل | n3=تقدم بطلب | n4=هيئة تسوية | n5=حسم غير مشروع",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / or\n            :op1 (n2a / عامل)\n            :op2 (n2b / \"من يمثله\")\n            :op3 (n2c / \"مدير مكتب العمل المختص\"))\n   :ARG1 (n3 / تقدم\n            :ARG1 (n4 / طلب)\n            :ARG2 (n5 / \"هيئة تسوية الخلافات العمالية\")\n            :purpose (n6 / أمر\n                        :ARG1 (n7 / or\n                                 :op1 (n7a / \"رد ما حسم دون وجه حق\")\n                                 :op2 (n7b / \"دفع أجور متأخرة\"))))\n   :condition (n8 / or\n                 :op1 (n8a / \"حسم غير مشروع بدون موافقة\")\n                 :op2 (n8b / \"تأخر في سداد الأجر دون مسوغ\")))"
+        },
+        {
+          "graph_id": "graph_article94_authority_fine",
+          "applies_to": "article94_discretionary",
+          "node_map": "n1=يجوز | n2=هيئة | n3=غرامة | n4=ضعف ما حسم | n5=ثبوت مخالفة",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"هيئة تسوية الخلافات العمالية\")\n   :ARG1 (n3 / توقيع\n            :ARG1 (n4 / غرامة\n                     :quant (n4a / \"لا تتجاوز ضعف ما حسم أو ضعف الأجر المتأخر\"))\n            :ARG2 (n5 / \"صاحب العمل\"))\n   :condition (n6 / إثبات :ARG1 (n7 / \"مخالفة الحسم أو التأخر\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "95_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article95_wage_determination",
+          "applies_to": "article95_LL",
+          "node_map": "n1=تقدير أجر | n2=لا نص في عقد | n3=عرف مهنة | n4=هيئة تسوية",
+          "amr_code": "(n1 / تقدير\n   :ARG1 (n2 / أجر)\n   :condition (n3 / عدم :ARG0-of (n4 / نص\n                                     :ARG0 (n5 / or :op1 \"عقد العمل\" :op2 \"لائحة تنظيم العمل\")))\n   :manner (n6 / or\n              :op1 (n6a / \"أجر مماثل في المنشأة\" :condition (n6b / وجود))\n              :op2 (n6c / \"عرف المهنة في الجهة\" :condition (n6d / عدم :ARG0-of n6b))\n              :op3 (n6e / تقدير :ARG0 (n7 / \"هيئة تسوية الخلافات العمالية\") :manner (n7a / عدالة))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "96_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article96_piecework_wage",
+          "applies_to": "article96_LL",
+          "node_map": "n1=يعتمد | n2=متوسط أجر | n3=قطعة أو إنتاج | n4=سنة أخيرة | n5=حقوق نظامية",
+          "amr_code": "(n1 / يعتمد\n   :ARG1 (n2 / \"متوسط الأجر\"\n            :ARG2 (n3 / \"أيام العمل الفعلية\")\n            :time (n4 / \"السنة الأخيرة من الخدمة\"))\n   :condition (n5 / \"أجر محدد على أساس\" :mod (n5a / or :op1 قطعة :op2 إنتاج))\n   :purpose (n6 / حساب :ARG1 (n7 / حقوق :mod (n7a / \"مقررة نظاماً\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "97_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article97_detention_pay",
+          "applies_to": "article97_obligation1",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=دفع 50% | n4=توقيف عامل | n5=180 يوماً",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / دفع\n            :ARG1 (n4 / أجر :quant 50 :unit \"%\")\n            :ARG2 (n5 / عامل :ARG0-of (n6 / توقيف :location \"جهات مختصة\")))\n   :time (n7 / \"حتى الفصل في القضية\")\n   :mod (n8 / \"شرط لا تزيد مدة التوقيف على 180 يوماً\"))"
+        },
+        {
+          "graph_id": "graph_article97_acquittal_restitution",
+          "applies_to": "article97_obligation2",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=رد ما حسم | n4=براءة عامل",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / رد\n            :ARG1 (n4 / \"ما سبق حسمه من أجر\")\n            :ARG2 (n5 / عامل))\n   :condition (n6 / or\n                 :op1 (n6a / براءة :ARG0 n5)\n                 :op2 (n6b / \"حفظ التحقيق لعدم ثبوت التهمة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "98_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article98_working_hours",
+          "applies_to": "article98_LL",
+          "node_map": "n1=حظر | n2=تشغيل | n3=أكثر من 8 ساعات | n4=48 أسبوعياً | n5=رمضان 6 ساعات",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / تشغيل\n            :ARG1 (n3 / عامل)\n            :quant (n4 / and\n                      :op1 (n4a / \"أكثر من ثماني ساعات يومياً\")\n                      :op2 (n4b / \"أكثر من ثمان وأربعين ساعة أسبوعياً\")))\n   :exception (n5 / تخفيض\n                 :ARG1 (n6 / ساعات)\n                 :ARG2 (n7 / and\n                          :op1 (n7a / \"ست ساعات يومياً\")\n                          :op2 (n7b / \"ست وثلاثون ساعة أسبوعياً\"))\n                 :condition (n8 / \"شهر رمضان\")\n                 :ARG0 (n9 / مسلمون)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "99_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article99_flexible_hours",
+          "applies_to": "article99_LL",
+          "node_map": "n1=يجوز | n2=زيادة | n3=9 ساعات | n4=تخفيض | n5=7 ساعات | n6=فئات معينة | n7=قرار الوزير",
+          "amr_code": "(n1 / يجوز\n   :ARG1 (n2 / or\n            :op1 (n2a / زيادة\n                    :ARG1 (n3 / ساعات :quant 9)\n                    :condition (n4 / or\n                                  :op1 (n4a / \"فئات عمال\")\n                                  :op2 (n4b / \"صناعات لا يشتغل فيها بصفة مستمرة\")))\n            :op2 (n2b / تخفيض\n                    :ARG1 (n5 / ساعات :quant 7)\n                    :condition (n6 / or\n                                  :op1 (n6a / \"فئات عمال\")\n                                  :op2 (n6b / \"صناعات خطرة أو ضارة\"))))\n   :manner (n7 / قرار :ARG0 (n8 / وزير)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "100_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article100_shift_work_hours",
+          "applies_to": "article100_LL",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=زيادة ساعات | n4=أعمال تناوب | n5=موافقة وزارة | n6=متوسط 8 ساعات",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / زيادة\n            :ARG1 (n4 / ساعات :ARG1 (n5 / عمل))\n            :ARG2 (n6 / and\n                     :op1 (n6a / \"ثماني ساعات يومياً\")\n                     :op2 (n6b / \"48 ساعة أسبوعياً\"))\n            :condition (n7 / \"أعمال تناوب\"))\n   :condition (n8 / and\n                 :op1 (n8a / موافقة :ARG0 (n9 / وزارة))\n                 :op2 (n8b / شرط\n                          :ARG1 (n10 / عدم\n                                    :ARG0-of (n11 / زيادة\n                                                :ARG1 (n12 / متوسط\n                                                          :quant (n13 / \"8 ساعات يومياً أو 48 أسبوعياً\"))\n                                                :time (n14 / \"3 أسابيع أو أقل\"))))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "101_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article101_work_rest_regulation",
+          "applies_to": "article101_LL",
+          "node_map": "n1=تنظيم | n2=ساعات عمل | n3=فترات راحة | n4=5 ساعات متتالية | n5=30 دقيقة | n6=11 ساعة بمكان",
+          "amr_code": "(n1 / تنظيم\n   :ARG1 (n2 / and\n            :op1 (n2a / \"ساعات العمل\")\n            :op2 (n2b / \"فترات الراحة\"))\n   :constraint (n3 / and\n                  :op1 (n3a / عدم\n                           :ARG0-of (n4 / عمل\n                                       :ARG0 (n5 / عامل)\n                                       :quant (n6 / \"أكثر من خمس ساعات متتالية\")\n                                       :mod (n6a / \"بدون فترة راحة\")))\n                  :op2 (n3b / \"فترة راحة وصلاة وطعام\"\n                           :duration (n7 / \"لا تقل عن نصف ساعة\"))\n                  :op3 (n3c / عدم\n                           :ARG0-of (n8 / بقاء\n                                       :ARG0 n5\n                                       :location (n9 / \"مكان العمل\")\n                                       :quant (n10 / \"أكثر من إحدى عشرة ساعة يومياً\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "102_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article102_rest_not_work_time",
+          "applies_to": "article102_definition",
+          "node_map": "n1=لا تدخل | n2=فترات راحة | n3=ساعات فعلية | n4=خارج سلطة صاحب العمل",
+          "amr_code": "(n1 / لا_تدخل\n   :ARG1 (n2 / فترات\n            :consist-of (n3 / and\n                           :op1 (n3a / راحة)\n                           :op2 (n3b / صلاة)\n                           :op3 (n3c / طعام)))\n   :ARG2 (n4 / \"ساعات العمل الفعلية\"))\n(n5 / عدم\n   :ARG0-of (n6 / خضوع\n               :ARG0 (n7 / عامل)\n               :ARG1 (n8 / سلطة :poss (n9 / \"صاحب العمل\"))\n               :time (n2a / \"خلال فترات الراحة\")))"
+        },
+        {
+          "graph_id": "graph_article102_rest_stay_prohibition",
+          "applies_to": "article102_prohibition",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=إلزام عامل | n4=بقاء بمكان العمل | n5=فترات راحة",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إلزام\n            :ARG1 (n4 / عامل)\n            :ARG2 (n5 / بقاء :location (n6 / \"مكان العمل\")))\n   :time (n7 / \"خلال فترات الراحة والصلاة والطعام\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "103_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article103_continuous_work_authority",
+          "applies_to": "article103_discretionary",
+          "node_map": "n1=يجوز | n2=الوزير | n3=تحديد حالات | n4=استمرار عمل دون راحة | n5=أسباب فنية",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / وزير)\n   :ARG1 (n3 / تحديد\n            :ARG1 (n4 / حالات\n                     :mod (n5 / and\n                              :op1 (n5a / استمرار :ARG1 (n6 / عمل))\n                              :op2 (n5b / عدم :ARG0-of (n7 / وجود :ARG1 (n8 / \"فترة راحة\"))))))\n   :manner (n9 / قرار :ARG0 n2)\n   :cause (n10 / or\n             :op1 (n10a / \"أسباب فنية\")\n             :op2 (n10b / \"ظروف التشغيل\")))"
+        },
+        {
+          "graph_id": "graph_article103_alternate_rest_obligation",
+          "applies_to": "article103_obligation",
+          "node_map": "n1=يلتزم | n2=صاحب العمل | n3=فترة راحة | n4=أثناء العمل | n5=إدارة المنشأة",
+          "amr_code": "(n1 / يلتزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إعطاء\n            :ARG1 (n4 / \"فترة للصلاة والطعام والراحة\")\n            :time (n5 / \"أثناء العمل\"))\n   :manner (n6 / تنظيم :ARG0 (n7 / \"إدارة المنشأة\"))\n   :condition (n8 / \"الحالات والأعمال المحددة بقرار الوزير\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "104_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article104_friday_rest",
+          "applies_to": "article104_definition",
+          "node_map": "n1=يوم الجمعة | n2=راحة أسبوعية | n3=أجر كامل | n4=24 ساعة",
+          "amr_code": "(n1 / اعتبار\n   :ARG1 (n2 / \"يوم الجمعة\")\n   :ARG2 (n3 / \"يوم الراحة الأسبوعية\")\n   :ARG0 (n4 / \"جميع العمال\"))\n(n5 / وصف\n   :ARG1 n3\n   :ARG2 (n6 / and\n            :op1 (n6a / \"بأجر كامل\")\n            :op2 (n6b / \"لا تقل عن 24 ساعة متتالية\")))"
+        },
+        {
+          "graph_id": "graph_article104_rest_day_substitution",
+          "applies_to": "article104_discretionary",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=استبدال يوم الجمعة | n4=إبلاغ مكتب العمل | n5=تمكين من واجبات دينية",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / استبدال\n            :ARG1 (n4 / \"يوم الجمعة\")\n            :ARG2 (n5 / \"يوم آخر من الأسبوع\")\n            :ARG2 (n6 / \"بعض العمال\"))\n   :condition (n7 / إبلاغ :ARG0 n2 :ARG1 (n8 / \"مكتب العمل المختص\"))\n   :mod (n9 / تمكين :ARG1 n6 :ARG2 (n10 / \"واجبات دينية\")))"
+        },
+        {
+          "graph_id": "graph_article104_no_cash_substitute",
+          "applies_to": "article104_prohibition",
+          "node_map": "n1=حظر | n2=تعويض | n3=يوم راحة | n4=مقابل نقدي",
+          "amr_code": "(n1 / حظر\n   :ARG1 (n2 / تعويض\n            :ARG1 (n3 / \"يوم الراحة الأسبوعية\")\n            :manner (n4 / \"مقابل نقدي\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "105_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article105_LL",
+          "applies_to": "article105_LL",
+          "node_map": "n1=يجوز | n2=تجميع راحات أسبوعية | n3=أماكن بعيدة | n4=8 أسابيع | n5=اتفاق | n6=موافقة وزارة",
+          "amr_code": "(n1 / يجوز\n   :ARG1 (n2 / تجميع\n            :ARG1 (n3 / \"راحات أسبوعية\")\n            :quant (n4 / \"لا تتجاوز ثمانية أسابيع\"))\n   :condition (n5 / and\n                 :op1 (n5a / اتفاق\n                          :ARG0 (n6 / and :op1 \"صاحب العمل\" :op2 عمال))\n                 :op2 (n5b / موافقة :ARG0 (n7 / وزارة))\n                 :op3 (n5c / \"أماكن بعيدة عن العمران\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "106_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article106_exceptions",
+          "applies_to": "article106_LL",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=عدم تقيد | n4=حالات استثنائية | n5=10 ساعات | n6=60 أسبوعياً",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / عدم\n            :ARG0-of (n4 / تقيد\n                        :ARG1 (n5 / \"أحكام ساعات العمل والراحة\")))\n   :condition (n6 / or\n                 :op1 (n6a / \"جرد سنوي أو تصفية\" :quant (n6b / \"لا يزيد على 30 يوماً/سنة\"))\n                 :op2 (n6c / \"منع حادث خطر أو إصلاحه\")\n                 :op3 (n6d / \"ضغط عمل غير عادي\")\n                 :op4 (n6e / \"أعياد ومواسم بقرار الوزير\"))\n   :constraint (n7 / \"لا تزيد ساعات العمل على 10 يومياً أو 60 أسبوعياً\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "107_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article107_overtime_pay",
+          "applies_to": "article107_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=أجر إضافي | n4=150% | n5=ساعات إضافية | n6=عطل وأعياد",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / دفع\n            :ARG1 (n4 / \"أجر إضافي\"\n                     :equiv (n5 / أجر\n                               :quant (n5a / \"ساعة مضاف إليها 50% من الأجر الأساسي\")))\n            :ARG2 (n6 / عامل))\n   :condition (n7 / \"ساعات عمل إضافية\"\n                 :mod (n8 / or\n                        :op1 (n8a / \"زيادة على المعيار الأسبوعي\")\n                        :op2 (n8b / \"أيام عطل وأعياد\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "108_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article108_exemptions",
+          "applies_to": "article108_LL",
+          "node_map": "n1=لا تسري | n2=أحكام ساعات العمل | n3=فئات مستثناة",
+          "amr_code": "(n1 / لا_تسري\n   :ARG1 (n2 / أحكام :mod (n2a / \"ساعات العمل والراحة\"))\n   :ARG2 (n3 / and\n            :op1 (n3a / \"مناصب عالية ذات مسؤولية\" :mod (n3b / \"لهم سلطة صاحب العمل\"))\n            :op2 (n3c / \"أعمال تجهيزية أو تكميلية\")\n            :op3 (n3d / \"عمل متقطع بالضرورة\")\n            :op4 (n3e / \"عمال حراسة ونظافة\" :mod (n3f / \"عدا الأمنية المدنية\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "109_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article109_annual_leave_entitlement",
+          "applies_to": "article109_entitlement",
+          "node_map": "n1=يستحق | n2=عامل | n3=إجازة سنوية | n4=21 يوماً | n5=30 يوماً بعد 5 سنوات",
+          "amr_code": "(n1 / يستحق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / إجازة\n            :mod (n3a / سنوية)\n            :duration (n4 / or\n                         :op1 (n4a / \"لا تقل عن 21 يوماً\"\n                                  :condition (n4b / \"أقل من 5 سنوات\"))\n                         :op2 (n4c / \"لا تقل عن 30 يوماً\"\n                                  :condition (n4d / \"5 سنوات متصلة فأكثر\")))\n            :mod (n5 / \"بأجر يدفع مقدماً\")))"
+        },
+        {
+          "graph_id": "graph_article109_leave_obligation",
+          "applies_to": "article109_obligation",
+          "node_map": "n1=يجب | n2=عامل | n3=تمتع بإجازة | n4=سنة الاستحقاق | n5=صاحب العمل | n6=تحديد مواعيد | n7=30 يوماً",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / تمتع :ARG1 (n4 / إجازة) :time (n5 / \"سنة الاستحقاق\"))\n   :mod (n6 / حظر\n            :ARG1 (n7 / or\n                     :op1 (n7a / \"النزول عن الإجازة\")\n                     :op2 (n7b / \"أخذ بدل نقدي أثناء الخدمة\"))))\n(n8 / تحديد\n   :ARG0 (n9 / \"صاحب العمل\")\n   :ARG1 (n10 / مواعيد :ARG1 (n4a / إجازات))\n   :mod (n11 / \"وفقاً لمقتضيات العمل\")\n   :manner (n12 / إشعار\n              :ARG1 (n2a / عامل)\n              :time (n13 / \"30 يوماً على الأقل\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "110_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article110_worker_postponement",
+          "applies_to": "article110_worker_right",
+          "node_map": "n1=يجوز | n2=عامل | n3=تأجيل إجازة | n4=موافقة صاحب العمل",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / تأجيل\n            :ARG1 (n4 / إجازة :mod (n4a / سنوية))\n            :ARG2 (n5 / \"السنة التالية\"))\n   :condition (n6 / موافقة :ARG0 (n7 / \"صاحب العمل\")))"
+        },
+        {
+          "graph_id": "graph_article110_employer_postponement",
+          "applies_to": "article110_employer_right",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=تأجيل | n4=90 يوماً | n5=موافقة عامل بعدها",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / تأجيل\n            :ARG1 (n4 / إجازة :poss (n5 / عامل))\n            :duration (n6 / \"لا تزيد على تسعين يوماً\"))\n   :condition (n7 / اقتضاء :ARG1 (n8 / \"ظروف العمل\"))\n   :consequence (n9 / يجب\n                   :condition (n10 / \"استمرار التأجيل\")\n                   :ARG1 (n11 / موافقة :ARG0 n5 :mod (n11a / كتابية))\n                   :mod (n12 / \"لا يتعدى نهاية السنة التالية\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "111_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article111_LL",
+          "applies_to": "article111_LL",
+          "node_map": "n1=يستحق | n2=عامل | n3=أجر إجازة غير مستعملة | n4=ترك العمل",
+          "amr_code": "(n1 / يستحق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / أجر\n            :ARG1 (n4 / \"أيام إجازة مستحقة غير مستعملة\"))\n   :condition (n5 / ترك :ARG0 n2 :ARG1 (n6 / عمل))\n   :mod (n7 / يستحق\n            :ARG1 (n8 / \"أجر إجازة بنسبة المدة المقضية في السنة\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "112_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article112_LL",
+          "applies_to": "article112_LL",
+          "node_map": "n1=حق | n2=كل عامل | n3=إجازة بأجر كامل | n4=أعياد ومناسبات | n5=لائحة",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / \"كل عامل\")\n   :ARG1 (n3 / إجازة\n            :mod (n3a / \"بأجر كامل\")\n            :time (n4 / and\n                     :op1 (n4a / أعياد)\n                     :op2 (n4b / مناسبات))\n            :ARG0 (n5 / لائحة :ARG0-of (n6 / تحديد :ARG1 n4))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "113_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article113_worker_personal_leave",
+          "applies_to": "article113_worker_right",
+          "node_map": "n1=حق | n2=عامل | n3=إجازة بأجر | n4=ولادة | n5=زواج | n6=وفاة",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / إجازة :mod (n3a / \"بأجر\"))\n   :condition (n4 / or\n                 :op1 (n4a / ولادة\n                         :ARG1 (n4b / مولود :poss n2)\n                         :duration (n4c / \"يوم واحد\"))\n                 :op2 (n4d / زواج\n                         :ARG0 n2\n                         :duration (n4e / \"ثلاثة أيام\"))\n                 :op3 (n4f / وفاة\n                         :ARG1 (n4g / or\n                                  :op1 زوج :op2 أصول :op3 فروع)\n                         :duration (n4h / \"ثلاثة أيام\"))))"
+        },
+        {
+          "graph_id": "graph_article113_employer_right",
+          "applies_to": "article113_employer_right",
+          "node_map": "n1=يحق | n2=صاحب العمل | n3=طلب وثائق",
+          "amr_code": "(n1 / يحق\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / طلب\n            :ARG1 (n4 / وثائق :mod (n4a / \"مؤيدة للحالات\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "114_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article114_hajj_leave",
+          "applies_to": "article114_LL",
+          "node_map": "n1=حق | n2=عامل | n3=إجازة حج | n4=مرة واحدة | n5=سنتان خدمة | n6=لم يحج",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / إجازة\n            :purpose (n4 / \"أداء فريضة الحج\")\n            :mod (n3a / \"بأجر\")\n            :duration (n3b / \"10 إلى 15 يوماً\" :include (n3c / \"إجازة عيد الأضحى\")))\n   :frequency (n5 / \"مرة واحدة\" :time (n5a / \"طوال مدة الخدمة\"))\n   :condition (n6 / and\n                 :op1 (n6a / \"سنتان متصلتان في الخدمة\")\n                 :op2 (n6b / عدم :ARG0-of (n7 / \"أداء الحج من قبل\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "115_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article115_paid_exam_leave",
+          "applies_to": "article115_paid_leave",
+          "node_map": "n1=حق | n2=عامل منتسب | n3=إجازة بأجر | n4=امتحان | n5=سنة غير معادة",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / عامل\n            :ARG0-of (n2a / انتساب :ARG1 (n2b / \"مؤسسة تعليمية\")))\n   :ARG1 (n3 / إجازة\n            :mod (n3a / \"بأجر كامل\")\n            :duration (n3b / \"عدد أيام الامتحان الفعلية\"))\n   :purpose (n4 / \"تأدية الامتحان\")\n   :condition (n5 / \"سنة غير معادة\"))"
+        },
+        {
+          "graph_id": "graph_article115_unpaid_exam_leave",
+          "applies_to": "article115_unpaid_leave",
+          "node_map": "n1=حق | n2=عامل | n3=إجازة بدون أجر | n4=امتحان سنة معادة",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / إجازة :mod (n3a / \"دون أجر\"))\n   :condition (n4 / \"امتحان عن سنة معادة\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "116_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article116_unpaid_leave",
+          "applies_to": "article116_LL",
+          "node_map": "n1=يجوز | n2=عامل | n3=إجازة دون أجر | n4=موافقة صاحب العمل | n5=عقد موقوف 20 يوماً",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / حصول\n            :ARG1 (n4 / إجازة :mod (n4a / \"دون أجر\"))\n            :ARG2 (n5 / \"اتفاق الطرفين على المدة\"))\n   :condition (n6 / موافقة :ARG0 (n7 / \"صاحب العمل\"))\n   :consequence (n8 / اعتبار\n                   :ARG1 (n9 / \"عقد العمل\")\n                   :ARG2 (n10 / موقوف)\n                   :condition (n11 / زيادة :ARG1 n4 :ARG2 (n12 / \"عشرين يوماً\"))\n                   :exception (n13 / \"اتفاق الطرفين على خلاف ذلك\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "117_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article117_sick_leave",
+          "applies_to": "article117_LL",
+          "node_map": "n1=حق | n2=عامل مريض | n3=إجازة مرضية | n4=30 يوم كامل | n5=60 يوم 75% | n6=30 يوم بدون",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / عامل :ARG0-of (n2a / إثبات :ARG1 (n2b / مرض)))\n   :ARG1 (n3 / إجازة :mod (n3a / مرضية))\n   :manner (n4 / and\n              :op1 (n4a / أجر\n                      :quant (n4b / \"كامل\")\n                      :duration (n4c / \"30 يوماً الأولى\"))\n              :op2 (n4d / أجر\n                      :quant (n4e / \"ثلاثة أرباع\")\n                      :duration (n4f / \"60 يوماً التالية\"))\n              :op3 (n4g / \"دون أجر\"\n                      :duration (n4h / \"30 يوماً الأخيرة\")))\n   :time (n5 / \"خلال السنة الواحدة\"\n            :domain (n6 / \"تبدأ من تاريخ أول إجازة مرضية\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "118_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article118_leave_work_prohibition",
+          "applies_to": "article118_prohibition",
+          "node_map": "n1=حظر | n2=عامل | n3=عمل لدى غيره | n4=أثناء إجازة",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / عامل)\n   :ARG1 (n3 / عمل\n            :ARG2 (n4 / \"صاحب عمل آخر\"))\n   :time (n5 / \"أثناء تمتعه بأي من إجازاته\"))"
+        },
+        {
+          "graph_id": "graph_article118_employer_sanction",
+          "applies_to": "article118_employer_right",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=حرمان من أجر | n4=مخالفة العامل | n5=إثبات",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / or\n            :op1 (n3a / حرمان :ARG0 (n4 / عامل) :ARG1 (n5 / \"أجر مدة الإجازة\"))\n            :op2 (n3b / استرداد :ARG1 n5))\n   :condition (n6 / إثبات :ARG0 n2 :ARG1 (n7 / مخالفة :ARG0 n4)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "119_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article119_LL",
+          "applies_to": "article119_LL",
+          "node_map": "n1=لا يعد | n2=عاملون بدوام كامل | n3=عاملون لبعض الوقت | n4=تخفيض مؤقت جماعي",
+          "amr_code": "(n1 / عدم\n   :ARG0-of (n2 / اعتبار\n               :ARG1 (n3 / عاملون\n                        :mod (n3a / \"طوال الوقت\")\n                        :ARG0-of (n4 / تأثر\n                                    :ARG1 (n5 / تخفيض\n                                              :mod (n5a / and :op1 جماعي :op2 مؤقت)\n                                              :ARG1 (n6 / \"ساعات عمل عادية\")\n                                              :cause (n7 / or :op1 اقتصادي :op2 تقني :op3 هيكلي))))\n               :ARG2 (n8 / \"عاملون لبعض الوقت\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "120_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article120_part_time_regulation",
+          "applies_to": "article120_obligation",
+          "node_map": "n1=يصدر | n2=الوزير | n3=قواعد وضوابط | n4=عمل لبعض الوقت | n5=التزامات طرفين",
+          "amr_code": "(n1 / يصدر\n   :ARG0 (n2 / وزير)\n   :ARG1 (n3 / and\n            :op1 (n3a / قواعد)\n            :op2 (n3b / ضوابط))\n   :purpose (n4 / تنظيم\n               :ARG1 (n5 / \"العمل لبعض الوقت\"))\n   :consist-of (n6 / and\n                  :op1 (n6a / التزامات :poss (n7 / \"عامل لبعض الوقت\"))\n                  :op2 (n6b / التزامات :poss (n8 / \"صاحب العمل\"))))"
+        },
+        {
+          "graph_id": "graph_article120_part_time_limits",
+          "applies_to": "article120_definition",
+          "node_map": "n1=لا تسري | n2=أحكام النظام | n3=حدود الوزير | n4=استثناء سلامة",
+          "amr_code": "(n1 / لا_تسري\n   :ARG1 (n2 / \"أحكام النظام\")\n   :ARG2 (n3 / \"العمل لبعض الوقت\")\n   :mod (n4 / \"إلا في الحدود التي يقررها الوزير\")\n   :exception (n5 / حماية\n                 :ARG1 (n6 / and\n                          :op1 (n6a / \"السلامة والصحة المهنية\")\n                          :op2 (n6b / \"إصابات العمل\"))\n                 :ARG0 (n7 / \"العاملون طوال الوقت المماثلون\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "121_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article121_workplace_hygiene",
+          "applies_to": "article121_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=حفظ المنشأة | n4=صحية ونظيفة | n5=مياه شرب | n6=سلامة مهنية",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n0 / and\n            :op1 (n3 / حفظ\n                    :ARG1 (n4 / منشأة)\n                    :mod (n5 / and :op1 \"صحية\" :op2 نظيفة))\n            :op2 (n6 / إنارة :ARG1 n4)\n            :op3 (n7 / تأمين\n                    :ARG1 (n8 / and\n                              :op1 (n8a / \"مياه صالحة للشرب\")\n                              :op2 (n8b / \"مياه للاغتسال\")))\n            :op4 (n9 / and\n                    :op1 (n9a / \"قواعد الحماية والسلامة\")\n                    :op2 (n9b / \"قواعد الصحة المهنية\")))\n   :manner (n10 / \"وفق ما يحدده الوزير بقرار\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "122_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article122_safety_measures",
+          "applies_to": "article122_obligation",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=احتياطات حماية | n4=أخطار وأمراض | n5=تعليمات ظاهرة | n6=بالعربية",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n0 / and\n            :op1 (n3 / اتخاذ\n                    :ARG1 (n3a / احتياطات\n                              :purpose (n4 / حماية\n                                          :ARG1 (n5 / عمال)\n                                          :ARG2 (n6 / and\n                                                   :op1 (n6a / أخطار)\n                                                   :op2 (n6b / أمراض)\n                                                   :source (n6c / عمل)))))\n            :op2 (n7 / إعلان\n                    :ARG1 (n8 / تعليمات :topic (n9 / \"سلامة العمل والعمال\"))\n                    :location (n10 / \"مكان ظاهر في المنشأة\")\n                    :manner (n11 / and\n                               :op1 (n11a / \"باللغة العربية\")\n                               :op2 (n11b / \"بأي لغة يفهمها العمال\")))))"
+        },
+        {
+          "graph_id": "graph_article122_no_charge_prohibition",
+          "applies_to": "article122_prohibition",
+          "node_map": "n1=حظر | n2=صاحب العمل | n3=تحميل عمال | n4=تكلفة الحماية",
+          "amr_code": "(n1 / حظر\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / or\n            :op1 (n3a / تحميل\n                    :ARG1 (n4 / عمال)\n                    :ARG2 (n5 / مبلغ\n                              :purpose (n6 / \"توفير الحماية\")))\n            :op2 (n3b / اقتطاع\n                    :ARG2 (n7 / أجور :poss n4)\n                    :ARG1 n5)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "123_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article123_safety_notification",
+          "applies_to": "article123_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=إحاطة عامل | n4=مخاطر مهنة | n5=وسائل وقاية | n6=تدريب",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n0 / and\n            :op1 (n3 / إحاطة\n                    :ARG0 n2\n                    :ARG1 (n4 / عامل)\n                    :ARG2 (n5 / \"مخاطر مهنته\")\n                    :time (n5a / \"قبل مزاولة العمل\"))\n            :op2 (n6 / إلزام\n                    :ARG1 n4\n                    :ARG2 (n7 / \"استعمال وسائل الوقاية\"))\n            :op3 (n8 / توفير\n                    :ARG1 (n9 / \"أدوات وقاية شخصية\"))\n            :op4 (n10 / تدريب\n                    :ARG1 n4\n                    :ARG2 (n11 / \"استخدام الأدوات\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "124_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article124_LL",
+          "applies_to": "article124_LL",
+          "node_map": "n1=يجب | n2=عامل | n3=استعمال وقاية | n4=تنفيذ تعليمات | n5=امتناع عن إتلاف",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / عامل)\n   :ARG1 (n0 / and\n            :op1 (n3 / استعمال\n                    :ARG1 (n3a / \"وسائل وقائية\" :mod (n3b / \"مخصصة لكل عملية\")))\n            :op2 (n4 / محافظة :ARG1 n3a)\n            :op3 (n5 / تنفيذ\n                    :ARG1 (n5a / تعليمات\n                              :purpose (n5b / \"صحة العامل ووقايته من إصابات وأمراض\")))\n            :op4 (n6 / امتناع\n                    :ARG1 (n7 / or\n                              :op1 (n7a / فعل)\n                              :op2 (n7b / تقصير))\n                    :purpose (n8 / عدم :ARG0-of (n9 / إساءة :ARG1 (n10 / \"وسائل الحماية\"))))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "125_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article125_fire_safety",
+          "applies_to": "article125_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=احتياطات حريق | n4=منافذ نجاة | n5=تعليمات ظاهرة",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n0 / and\n            :op1 (n3 / اتخاذ\n                    :ARG1 (n3a / \"احتياطات الوقاية من الحريق\"))\n            :op2 (n4 / تهيئة\n                    :ARG1 (n4a / \"وسائل فنية لمكافحة الحريق\"))\n            :op3 (n5 / تأمين\n                    :ARG1 (n5a / \"منافذ نجاة\"\n                              :mod (n5b / \"صالحة للاستعمال في أي وقت\")))\n            :op4 (n6 / تعليق\n                    :ARG1 (n7 / \"تعليمات الوقاية من الحريق\")\n                    :location (n8 / \"مكان ظاهر\"\n                                  :location (n9 / \"أماكن العمل\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "126_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article126_third_party_liability",
+          "applies_to": "article126_LL",
+          "node_map": "n1=مسؤول | n2=صاحب العمل | n3=تعويض | n4=غير عمال | n5=أماكن العمل | n6=إهمال احتياطات",
+          "amr_code": "(n1 / مسؤولية\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / تعويض\n            :ARG2 (n4 / أشخاص\n                     :mod (n4a / \"غير عمال\")\n                     :ARG0-of (n4b / دخول\n                                 :ARG2 (n5 / \"أماكن العمل\")\n                                 :manner (n5a / or\n                                           :op1 \"بحكم الوظيفة\"\n                                           :op2 \"بموافقة صاحب العمل\")))\n            :ARG1 (n6 / and :op1 عطل :op2 ضرر))\n   :condition (n7 / إهمال\n                 :ARG1 (n8 / \"احتياطات فنية\" :mod (n8a / \"يتطلبها نوع العمل\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "127_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article127_LL",
+          "applies_to": "article127_LL",
+          "node_map": "n1=تطبق | n2=أحكام الفصل | n3=منشآت مخاطر كبرى",
+          "amr_code": "(n1 / تطبق\n   :ARG1 (n2 / \"أحكام هذا الفصل\")\n   :ARG2 (n3 / \"المنشآت ذات المخاطر الكبرى\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "128_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article128_definitions",
+          "applies_to": "article128_LL",
+          "node_map": "n1=تعريف | n2=منشأة مخاطر كبرى | n3=مادة خطرة | n4=حادث كبير",
+          "amr_code": "(n1 / تعريف\n   :ARG1 (n2 / \"المنشأة ذات المخاطر الكبرى\"\n            :definition (n2a / منشأة\n                           :ARG0-of (n2b / and\n                                       :op1 (n2c / إنتاج :mod (n2d / \"دائم أو مؤقت\"))\n                                       :op2 تجهيز :op3 مناولة :op4 استخدام :op5 تخزين)\n                           :ARG1 (n3 / \"مواد خطرة\")\n                           :quant (n3a / \"تتجاوز المعايير المسموح بها\"))))\n   :op2 (n4 / \"مادة خطرة\"\n            :definition (n4a / \"مادة أو مزيج\" :mod (n4b / or :op1 كيماوي :op2 فيزيائي :op3 سمي)))\n   :op3 (n5 / \"حادث كبير\"\n            :definition (n5a / حادث\n                           :mod (n5b / فجائي)\n                           :mod (n5c / or :op1 \"تسرب كبير\" :op2 حريق :op3 انفجار)\n                           :consequence (n5d / خطر :mod (n5e / \"على عمال أو جمهور أو بيئة\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "129_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article129_LL",
+          "applies_to": "article129_LL",
+          "node_map": "n1=تضع | n2=الوزارة | n3=ضوابط | n4=منشآت مخاطر كبرى | n5=مواد خطرة",
+          "amr_code": "(n1 / تضع\n   :ARG0 (n2 / وزارة)\n   :ARG1 (n3 / ضوابط\n            :purpose (n4 / تحديد :ARG1 (n5 / \"المنشآت ذات المخاطر الكبرى\"))\n            :based-on (n6 / or\n                         :op1 (n6a / \"قائمة المواد الخطرة\")\n                         :op2 (n6b / \"فئات المواد الخطرة\")\n                         :op3 (n6c / كلتيهما))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "130_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article130_LL",
+          "applies_to": "article130_LL",
+          "node_map": "n1=يجب | n2=أصحاب العمل | n3=تحديد وضع منشآت | n4=تنسيق مع الوزارة | n5=ضوابط 129",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"أصحاب العمل\")\n   :ARG1 (n3 / تحديد\n            :ARG1 (n4 / \"وضع منشآتهم\")\n            :based-on (n5 / ضوابط :ARG0-of (n6 / إشارة :ARG1 \"المادة 129\"))\n            :manner (n7 / تنسيق :ARG0 n2 :ARG1 (n8 / وزارة))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "131_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article131_major_hazards_regulations",
+          "applies_to": "article131_LL",
+          "node_map": "n1=يصدر | n2=الوزير | n3=لوائح وقرارات | n4=مخاطر كبرى | n5=حقوق وواجبات",
+          "amr_code": "(n1 / يصدر\n   :ARG0 (n2 / وزير)\n   :ARG1 (n3 / and\n            :op1 (n3a / لوائح)\n            :op2 (n3b / قرارات))\n   :ARG2 (n0 / and\n            :op1 (n4 / \"ترتيبات الوقاية من المخاطر الكبرى\")\n            :op2 (n5 / \"واجبات أصحاب العمل\")\n            :op3 (n6 / \"حماية الجمهور والبيئة\")\n            :op4 (n7 / and :op1 (n7a / \"حقوق العمال\") :op2 (n7b / واجباتهم))\n            :op5 (n8 / \"تدابير منع الحوادث الكبرى\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "132_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article132_exemption",
+          "applies_to": "article132_LL",
+          "node_map": "n1=لا تسري | n2=أحكام الفصل | n3=منشآت تأمينات اجتماعية",
+          "amr_code": "(n1 / لا_تسري\n   :ARG1 (n2 / \"أحكام هذا الفصل\")\n   :ARG2 (n3 / منشآت\n            :ARG0-of (n4 / خضوع\n                        :ARG1 (n5 / \"فرع الأخطار المهنية من نظام التأمينات الاجتماعية\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "133_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article133_employer_treatment_obligation",
+          "applies_to": "article133_LL",
+          "node_map": "n1=يلتزم | n2=صاحب العمل | n3=علاج | n4=نفقات | n5=إصابة عمل | n6=مرض مهني",
+          "amr_code": "(n1 / يلتزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / and\n            :op1 (n3a / علاج :ARG1 (n4 / عامل))\n            :op2 (n3b / تحمل\n                    :ARG1 (n5 / \"نفقات علاج\"\n                              :consist-of (n5a / and\n                                             :op1 \"إقامة مستشفى\"\n                                             :op2 \"فحوص وتحاليل\"\n                                             :op3 أشعة\n                                             :op4 \"أجهزة تعويضية\"\n                                             :op5 \"نفقات انتقال\"))))\n   :condition (n6 / or\n                 :op1 (n6a / \"إصابة عمل\")\n                 :op2 (n6b / \"مرض مهني\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "134_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article134_occupational_injury_definition",
+          "applies_to": "article134_LL",
+          "node_map": "n1=تعد | n2=إصابة | n3=نظام التأمينات | n4=أمراض مهنية | n5=تاريخ أول فحص",
+          "amr_code": "(n1 / تعد\n   :ARG1 (n2 / إصابة)\n   :ARG2 (n3 / \"إصابة عمل\")\n   :mod (n4 / \"وفق نظام التأمينات الاجتماعية\"))\n(n5 / تعد\n   :ARG1 (n6 / \"أمراض مهنية\")\n   :ARG2 (n7 / \"إصابات عمل\"))\n(n8 / تعد\n   :ARG1 (n9 / \"تاريخ أول مشاهدة طبية\")\n   :ARG2 (n10 / \"تاريخ الإصابة\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "135_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article135_relapse",
+          "applies_to": "article135_LL",
+          "node_map": "n1=تعد | n2=انتكاس ومضاعفات | n3=إصابة أصلية | n4=نفس الأحكام",
+          "amr_code": "(n1 / تعد\n   :ARG1 (n2 / or :op1 انتكاس :op2 \"مضاعفات ناشئة عن الإصابة\")\n   :ARG2 (n3 / \"إصابة أصلية\")\n   :consequence (n4 / تطبيق\n                   :ARG1 (n5 / \"أحكام المعونة والعلاج الأصلية\")\n                   :ARG2 n2))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "136_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article136_disease_schedule",
+          "applies_to": "article136_LL",
+          "node_map": "n1=تحدد | n2=أمراض مهنية | n3=جدول أمراض | n4=درجات عجز | n5=جدول دليل نسب",
+          "amr_code": "(n1 / تحدد\n   :ARG1 (n2 / \"أمراض مهنية\")\n   :manner (n3 / \"جدول الأمراض المهنية في نظام التأمينات الاجتماعية\"))\n(n4 / تحدد\n   :ARG1 (n5 / \"درجات العجز الدائم\" :mod (n5a / or :op1 كلي :op2 جزئي))\n   :manner (n6 / \"جدول دليل نسب العجز في النظام ذاته\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "137_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article137_temporary_disability",
+          "applies_to": "article137_LL",
+          "node_map": "n1=حق | n2=مصاب | n3=معونة مالية | n4=30 يوم كامل | n5=75% للعلاج | n6=عجز كلي",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / مصاب :mod (n2a / \"عجز مؤقت عن العمل\"))\n   :ARG1 (n3 / \"معونة مالية\"\n            :manner (n4 / and\n                       :op1 (n4a / أجر :quant (n4b / كامل) :duration (n4c / \"30 يوماً\"))\n                       :op2 (n4d / أجر :quant (n4e / \"75%\") :duration (n4f / \"طوال العلاج\")))))\n(n5 / اعتبار\n   :ARG1 (n6 / إصابة)\n   :ARG2 (n7 / \"عجز كلي\")\n   :condition (n8 / or\n                 :op1 (n8a / بلوغ :ARG1 (n9 / \"سنة علاج\"))\n                 :op2 (n8b / \"تقرير طبي بعدم احتمال الشفاء\"))\n   :consequence (n10 / and\n                   :op1 (n10a / إنهاء :ARG1 (n11 / \"عقد العمل\"))\n                   :op2 (n10b / تعويض)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "138_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article138_permanent_disability_compensation",
+          "applies_to": "article138_LL",
+          "node_map": "n1=حق | n2=مصاب أو مستحقون | n3=تعويض | n4=3 سنوات | n5=54000 ريال حد أدنى | n6=عجز جزئي",
+          "amr_code": "(n1 / حق\n   :ARG0 (n2 / or :op1 مصاب :op2 (n2a / \"مستحقون عنه\"))\n   :ARG1 (n3 / تعويض\n            :equiv (n4 / أجر :duration (n4a / \"ثلاث سنوات\"))\n            :quant (n5 / \"حد أدنى 54000 ريال\"))\n   :condition (n6 / or\n                 :op1 (n6a / \"عجز دائم كلي\")\n                 :op2 (n6b / وفاة :cause \"إصابة\")))\n(n7 / تعويض\n   :ARG0 (n8 / مصاب :mod (n8a / \"عجز دائم جزئي\"))\n   :ARG1 (n9 / \"نسبة العجز مضروبة في تعويض العجز الكلي\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "139_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article139_employer_exemption",
+          "applies_to": "article139_LL",
+          "node_map": "n1=لا يلزم | n2=صاحب العمل | n3=تعمد الإصابة | n4=سوء سلوك | n5=امتناع عن علاج",
+          "amr_code": "(n1 / لا_يلزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / التزامات\n            :mod (n3a / \"المواد 133 و137 و138\"))\n   :condition (n4 / or\n                 :op1 (n4a / تعمد\n                          :ARG0 (n5 / عامل)\n                          :ARG1 (n6 / \"إصابة نفسه\"))\n                 :op2 (n4b / \"سوء سلوك مقصود\" :ARG0 n5)\n                 :op3 (n4c / امتناع\n                          :ARG0 n5\n                          :ARG1 (n7 / or\n                                   :op1 (n7a / \"عرض نفسه على طبيب\")\n                                   :op2 (n7b / \"قبول العلاج\"))\n                          :mod (n7c / \"دون سبب مشروع\"))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "140_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article140_previous_employer_liability",
+          "applies_to": "article140_LL",
+          "node_map": "n1=يلزم | n2=أصحاب عمل سابقون | n3=تعويض | n4=نسبة مدة | n5=تقرير طبي | n6=مرض مهني",
+          "amr_code": "(n1 / يلزم\n   :ARG0 (n2 / \"أصحاب العمل السابقون\")\n   :ARG1 (n3 / تعويض\n            :ARG1 (n4 / عامل :mod (n4a / \"مصاب بمرض مهني\"))\n            :quant (n5 / \"نسبة المدة في خدمة كل منهم\"))\n   :based-on (n6 / \"تقرير طبي للطبيب المعالج\")\n   :condition (n7 / and\n                 :op1 (n7a / \"الصناعات أو المهن المزاولة\")\n                 :op2 (n7b / \"تكون سبباً في المرض\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "141_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article141_LL",
+          "applies_to": "article141_LL",
+          "node_map": "n1=تحدد | n2=الوزير | n3=إجراءات إبلاغ | n4=إصابات عمل | n5=قرار",
+          "amr_code": "(n1 / تحدد\n   :ARG0 (n2 / وزير)\n   :ARG1 (n3 / \"إجراءات الإبلاغ عن إصابات العمل\")\n   :manner (n4 / قرار :ARG0 n2))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "142_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article142_first_aid",
+          "applies_to": "article142_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=إعداد خزانة إسعافات | n4=أدوية | n5=لائحة تحدد المحتويات",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إعداد\n            :ARG1 (n4 / \"خزانة إسعافات طبية\"\n                     :quant (n4a / \"أو أكثر\")\n                     :consist-of (n5 / and :op1 أدوية :op2 \"ما يلزم للإسعافات الأولية\"))))\n   :manner (n6 / تحديد\n              :ARG0 (n7 / لائحة)\n              :ARG1 (n8 / and\n                       :op1 \"وسائل الإسعافات الأولية وعددها\"\n                       :op2 \"كميات الأدوية\"\n                       :op3 \"وسائل الحفظ\"\n                       :op4 \"شروط القائم على الإسعافات\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "143_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article143_occupational_medical_exam",
+          "applies_to": "article143_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=فحص | n4=عمال معرضون | n5=أمراض مهنية | n6=سنوياً | n7=توثيق",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n0 / and\n            :op1 (n3 / عهد\n                    :ARG0 n2\n                    :ARG1 (n4 / طبيب)\n                    :ARG2 (n5 / فحص\n                              :ARG1 (n6 / عمال\n                                       :mod (n6a / \"معرضون للأمراض المهنية\"))\n                              :mod (n5a / شامل)\n                              :frequency (n7 / \"مرة كل سنة على الأقل\")))\n            :op2 (n8 / إثبات\n                    :ARG1 (n9 / \"نتيجة الفحص\")\n                    :location (n10 / and\n                                 :op1 (n10a / سجلات)\n                                 :op2 (n10b / \"ملفات العمال\")))))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "144_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article144_health_care",
+          "applies_to": "article144_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=رعاية صحية | n4=عمال | n5=مستويات الوزير | n6=ضمان صحي",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / توفير\n            :ARG1 (n4 / \"عناية صحية\"\n                     :mod (n4a / and :op1 وقائية :op2 علاجية))\n            :beneficiary (n5 / عمال))\n   :manner (n6 / \"وفق مستويات يقررها الوزير\")\n   :mod (n7 / \"مراعاة نظام الضمان الصحي التعاوني\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "145_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article145_savings_fund",
+          "applies_to": "article145_discretionary",
+          "node_map": "n1=يجوز | n2=صاحب العمل | n3=إنشاء صندوق ادخار | n4=موافقة الوزير | n5=اختياري للعمال",
+          "amr_code": "(n1 / يجوز\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / إنشاء\n            :ARG1 (n4 / \"صندوق للتوفير والادخار\")\n            :mod (n5 / مساهمة :ARG0 (n6 / عمال) :mod (n5a / اختياري)))\n   :condition (n7 / موافقة :ARG0 (n8 / وزير)))"
+        },
+        {
+          "graph_id": "graph_article145_announcement",
+          "applies_to": "article145_obligation",
+          "node_map": "n1=يجب | n2=إعلان | n3=أحكام الصندوق | n4=عمال",
+          "amr_code": "(n1 / يجب\n   :ARG1 (n2 / إعلان\n            :ARG1 (n3 / أحكام :topic (n4 / \"عمل الصندوق\"))\n            :ARG2 (n5 / عمال)))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "146_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article146_remote_area_services",
+          "applies_to": "article146_LL",
+          "node_map": "n1=يلزم | n2=صاحب العمل | n3=خدمات | n4=أماكن بعيدة | n5=حوانيت | n6=ترفيه | n7=رعاية | n8=مدارس | n9=مساجد | n10=محو أمية",
+          "amr_code": "(n1 / يلزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / and\n            :op1 (n3a / توفير\n                    :ARG1 (n4 / حوانيت\n                              :purpose (n4a / \"بيع طعام وملابس وحاجات ضرورية\"\n                                           :mod \"بأسعار معتدلة\")))\n            :op2 (n3b / توفير\n                    :ARG1 (n5 / and\n                              :op1 \"وسائل ترفيه\"\n                              :op2 \"وسائل تثقيف\"\n                              :op3 \"ملاعب رياضية\"))\n            :op3 (n3c / \"ترتيبات طبية\" :purpose (n3d / \"صحة عمال وعلاج أسرهم\"))\n            :op4 (n3e / توفير :ARG1 (n5a / مدارس :purpose \"تعليم أولاد العمال\"))\n            :op5 (n3f / إعداد :ARG1 (n5b / \"مساجد أو مصليات\"))\n            :op6 (n3g / إعداد :ARG1 (n5c / \"برامج محو أمية\")))\n   :condition (n6 / \"أماكن بعيدة عن العمران\")\n   :manner (n7 / \"وفقاً لما يحدده الوزير\"))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "147_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article147_housing_meals",
+          "applies_to": "article147_LL",
+          "node_map": "n1=يلزم | n2=صاحب العمل | n3=مساكن | n4=مخيمات | n5=وجبات | n6=أماكن بعيدة ومناجم | n7=الوزير يحدد",
+          "amr_code": "(n1 / يلزم\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / توفير\n            :ARG1 (n4 / and\n                     :op1 (n4a / مساكن)\n                     :op2 (n4b / مخيمات)\n                     :op3 (n4c / \"وجبات غذائية\"))\n            :beneficiary (n5 / عمال))\n   :condition (n6 / and\n                 :op1 (n6a / \"أماكن بعيدة عن العمران\")\n                 :op2 (n6b / مناجم)\n                 :op3 (n6c / محاجر)\n                 :op4 (n6d / \"مراكز تنقيب عن النفط\"))\n   :manner (n7 / تحديد\n              :ARG0 (n8 / وزير)\n              :ARG1 (n9 / and\n                       :op1 \"شروط المساكن والمخيمات ومواصفاتها\"\n                       :op2 \"عدد الوجبات وكمياتها وأنواعها\")))"
+        }
+      ]
+    },
+    {
+      "article_id"     : "148_LL",
+      "semantic_graphs": [
+        {
+          "graph_id": "graph_article148_transportation",
+          "applies_to": "article148_LL",
+          "node_map": "n1=يجب | n2=صاحب العمل | n3=وسائل انتقال | n4=محل إقامة | n5=أماكن العمل | n6=يومياً | n7=عدم توافر مواصلات",
+          "amr_code": "(n1 / يجب\n   :ARG0 (n2 / \"صاحب العمل\")\n   :ARG1 (n3 / توفير\n            :ARG1 (n4 / \"وسائل انتقال\")\n            :ARG2 (n5 / عمال)\n            :manner (n6 / and\n                       :op1 (n6a / \"من محل الإقامة أو مركز تجمع\")\n                       :op2 (n6b / \"إلى أماكن العمل وإعادتهم\"))\n            :frequency (n7 / يومياً))\n   :condition (n8 / عدم\n                 :ARG0-of (n9 / وصول\n                             :ARG1 (n10 / \"وسائل مواصلات منتظمة\")\n                             :ARG2 (n11 / \"أماكن العمل\")\n                             :mod (n12 / \"في مواعيد تتفق مع مواعيد العمل\"))))"
+        }
+      ]
+    }
+  ],
+  "internal_reference_edges": [
+    {
+      "source_article_id" : "52_LL",
+      "source_graph_ids"  : ["graph_article52_LL"],
+      "target_article_ids": ["37_LL"],
+      "target_graph_ids"  : [
+        "graph_article37_writing_term",
+        "graph_article37_default_term"
+      ],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة (السابعة والثلاثون) من هذا النظام"
+    },
+    {
+      "source_article_id" : "55_LL",
+      "source_graph_ids"  : [
+        "graph_article55_expiry",
+        "graph_article55_renewal_conversion"
+      ],
+      "target_article_ids": ["37_LL"],
+      "target_graph_ids"  : [
+        "graph_article37_writing_term",
+        "graph_article37_default_term"
+      ],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة (السابعة والثلاثون) من هذا النظام"
+    },
+    {
+      "source_article_id" : "60_LL",
+      "source_graph_ids"  : ["graph_article60_different_work_prohibition"],
+      "target_article_ids": ["38_LL"],
+      "target_graph_ids"  : [
+        "graph_article38_employer_prohibition",
+        "graph_article38_worker_prohibition"
+      ],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة (الثامنة والثلاثون) من هذا النظام"
+    },
+    {
+      "source_article_id" : "76_LL",
+      "source_graph_ids"  : ["graph_article76_LL"],
+      "target_article_ids": ["75_LL"],
+      "target_graph_ids"  : ["graph_article75_LL"],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة الخامسة والسبعون من هذا النظام"
+    },
+    {
+      "source_article_id" : "76_LL",
+      "source_graph_ids"  : ["graph_article76_LL"],
+      "target_article_ids": ["96_LL"],
+      "target_graph_ids"  : ["graph_article96_piecework_wage"],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة السادسة والتسعون من هذا النظام"
+    },
+    {
+      "source_article_id" : "81_LL",
+      "source_graph_ids"  : ["graph_article81_worker_leave_right"],
+      "target_article_ids": ["60_LL"],
+      "target_graph_ids"  : ["graph_article60_different_work_prohibition"],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة الستون من هذا النظام"
+    },
+    {
+      "source_article_id" : "86_LL",
+      "source_graph_ids"  : ["graph_article86_commission_exclusion"],
+      "target_article_ids": ["8_LL"],
+      "target_graph_ids"  : [
+        "graph_article8_nullity",
+        "graph_article8_settlement",
+        "graph_article8_acquired_rights"
+      ],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة (الثامنة) من هذا النظام"
+    },
+    {
+      "source_article_id" : "87_LL",
+      "source_graph_ids"  : [
+        "graph_article87_force_majeure",
+        "graph_article87_female_worker"
+      ],
+      "target_article_ids": ["85_LL"],
+      "target_graph_ids"  : ["graph_article85_resignation_reward"],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة الخامسة والثمانين من هذا النظام"
+    },
+    {
+      "source_article_id" : "99_LL",
+      "source_graph_ids"  : ["graph_article99_flexible_hours"],
+      "target_article_ids": ["98_LL"],
+      "target_graph_ids"  : ["graph_article98_working_hours"],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة الثامنة والتسعين من هذا النظام"
+    },
+    {
+      "source_article_id" : "105_LL",
+      "source_graph_ids"  : ["graph_article105_LL"],
+      "target_article_ids": ["104_LL"],
+      "target_graph_ids"  : [
+        "graph_article104_friday_rest",
+        "graph_article104_rest_day_substitution",
+        "graph_article104_no_cash_substitute"
+      ],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة الرابعة بعد المائة من هذا النظام"
+    },
+    {
+      "source_article_id": "106_LL",
+      "source_graph_ids": ["graph_article106_exceptions"],
+      "target_article_ids": ["98_LL", "101_LL", "104_LL"],
+      "target_graph_ids": [
+        "graph_article98_working_hours",
+        "graph_article101_work_rest_regulation",
+        "graph_article104_friday_rest",
+        "graph_article104_rest_day_substitution",
+        "graph_article104_no_cash_substitute"
+      ],
+      "relation": "internal_reference",
+      "mention": "المواد الثامنة والتسعين والأولى بعد المائة والفقرة (1) من المادة الرابعة بعد المائة"
+    },
+    {
+      "source_article_id" : "108_LL",
+      "source_graph_ids"  : ["graph_article108_exemptions"],
+      "target_article_ids": ["98_LL", "101_LL"],
+      "target_graph_ids"  : [
+        "graph_article98_working_hours",
+        "graph_article101_work_rest_regulation"
+      ],
+      "relation"          : "internal_reference",
+      "mention"           : "المادتين الثامنة والتسعين والأولى بعد المائة"
+    },
+    {
+      "source_article_id" : "130_LL",
+      "source_graph_ids"  : ["graph_article130_LL"],
+      "target_article_ids": ["129_LL"],
+      "target_graph_ids"  : ["graph_article129_LL"],
+      "relation"          : "internal_reference",
+      "mention"           : "المادة التاسعة والعشرين بعد المائة من هذا النظام"
+    },
+    {
+      "source_article_id": "139_LL",
+      "source_graph_ids": ["graph_article139_employer_exemption"],
+      "target_article_ids": ["133_LL", "137_LL", "138_LL"],
+      "target_graph_ids": [
+        "graph_article133_employer_treatment_obligation",
+        "graph_article137_temporary_disability",
+        "graph_article138_permanent_disability_compensation"
+      ],
+      "relation": "internal_reference",
+      "mention": "المواد الثالثة والثلاثين بعد المائة والسابعة والثلاثين بعد المائة والثامنة والثلاثين بعد المائة"
+    },
+    {
+      "source_article_id": "140_LL",
+      "source_graph_ids": ["graph_article140_previous_employer_liability"],
+      "target_article_ids": ["138_LL"],
+      "target_graph_ids": [
+        "graph_article138_permanent_disability_compensation"
+      ],
+      "relation": "internal_reference",
+      "mention": "المادة الثامنة والثلاثين بعد المائة من هذا النظام"
+    }
+  ],
+  "external_reference_edges": [
+    {
+      "source_article_id": "2_LL",
+      "source_graph_ids" : ["graph_article2_LL"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "لائحة تنظيم العمل",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "لائحة تنظيم العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "10_LL",
+      "source_graph_ids" : ["graph_article10_LL"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "لائحة تنظيم العمل",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "لائحة تنظيم العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "12_LL",
+      "source_graph_ids" : [
+        "graph_article12_knowledge",
+        "graph_article12_regulation_submission"
+      ],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "لائحة تنظيم العمل",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "لائحة لتنظيم العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "13_LL",
+      "source_graph_ids" : [
+        "graph_article13_ministry_obligation",
+        "graph_article13_employer_obligation"
+      ],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "لائحة تنظيم العمل",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "لائحة تنظيم العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "24_LL",
+      "source_graph_ids" : ["graph_article24_regulation_scope"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "تحدد اللائحة قواعد سير العمل وإجراءاته",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "25_LL",
+      "source_graph_ids" : [
+        "graph_article25_vacancies",
+        "graph_article25_nomination_response",
+        "graph_article25_worker_data",
+        "graph_article25_annual_report"
+      ],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "البيانات التي تحددها اللائحة",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "30_LL",
+      "source_graph_ids" : [
+        "graph_article30_LL",
+        "graph_article30_regulation"
+      ],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "تحدد اللائحة مهمات النشاط وشروط الترخيص",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "41_LL",
+      "source_graph_ids": ["graph_article41_LL"],
+      "target_article_id": null,
+      "target_graph_ids": [],
+      "target_name": "اللائحة",
+      "relation": "external_reference",
+      "reference_type": "regulation_reference",
+      "mention": "تحدد اللائحة شروط الاستقدام ونقل الخدمات وتغيير المهنة",
+      "target_available": false
+    },
+    {
+      "source_article_id": "42_LL",
+      "source_graph_ids" : [
+        "graph_article42_preparation",
+        "graph_article42_registry"
+      ],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "الشروط والقواعد التي تحددها اللائحة",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "44_LL",
+      "source_graph_ids" : ["graph_article44_LL"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "تحدد اللائحة المعايير والقواعد العامة",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "61_LL",
+      "source_graph_ids" : [
+        "graph_article61_forced_labor_prohibition",
+        "graph_article61_rights_time",
+        "graph_article61_authority_facilitation"
+      ],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللوائح والقرارات الصادرة تطبيقًا له",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_and_decisions_reference",
+      "mention"          : "اللوائح والقرارات الصادرة تطبيقًا له",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "65_LL",
+      "source_graph_ids" : ["graph_article65_LL"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللوائح والقرارات الصادرة تطبيقًا له",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_and_decisions_reference",
+      "mention"          : "اللوائح والقرارات الصادرة تطبيقًا له",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "67_LL",
+      "source_graph_ids" : ["graph_article67_LL"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "لائحة تنظيم العمل",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "لائحة تنظيم العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "74_LL",
+      "source_graph_ids" : ["graph_article74_termination_cases"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "لائحة تنظيم العمل",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "لائحة تنظيم العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "78_LL",
+      "source_graph_ids": ["graph_article78_reinstatement_right"],
+      "target_article_id": null,
+      "target_graph_ids": [],
+      "target_name": "لائحة المرافعات أمام هيئات تسوية الخلافات العمالية",
+      "relation": "external_reference",
+      "reference_type": "regulation_reference",
+      "mention": "لائحة المرافعات أمام هيئات تسوية الخلافات العمالية",
+      "target_available": false
+    },
+    {
+      "source_article_id": "95_LL",
+      "source_graph_ids" : ["graph_article95_wage_determination"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "لائحة تنظيم العمل",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "لائحة تنظيم العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "108_LL",
+      "source_graph_ids" : ["graph_article108_exemptions"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "تحدد اللائحة الأعمال والحد الأقصى لساعات العمل",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "112_LL",
+      "source_graph_ids" : ["graph_article112_LL"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "المناسبات التي تحددها اللائحة",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "132_LL",
+      "source_graph_ids" : ["graph_article132_exemption"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "نظام التأمينات الاجتماعية",
+      "relation"         : "external_reference",
+      "reference_type"   : "external_system",
+      "mention"          : "نظام التأمينات الاجتماعية",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "134_LL",
+      "source_graph_ids" : ["graph_article134_occupational_injury_definition"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "نظام التأمينات الاجتماعية",
+      "relation"         : "external_reference",
+      "reference_type"   : "external_system",
+      "mention"          : "نظام التأمينات الاجتماعية",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "136_LL",
+      "source_graph_ids" : ["graph_article136_disease_schedule"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "نظام التأمينات الاجتماعية",
+      "relation"         : "external_reference",
+      "reference_type"   : "external_system",
+      "mention"          : "نظام التأمينات الاجتماعية",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "142_LL",
+      "source_graph_ids" : ["graph_article142_first_aid"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "تحدد اللائحة وسائل الإسعافات الأولية",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "143_LL",
+      "source_graph_ids" : ["graph_article143_occupational_medical_exam"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "نظام التأمينات الاجتماعية",
+      "relation"         : "external_reference",
+      "reference_type"   : "external_system",
+      "mention"          : "نظام التأمينات الاجتماعية",
+      "target_available" : false
+    },
+    {
+      "source_article_id": "146_LL",
+      "source_graph_ids" : ["graph_article146_remote_area_services"],
+      "target_article_id": null,
+      "target_graph_ids" : [],
+      "target_name"      : "اللائحة",
+      "relation"         : "external_reference",
+      "reference_type"   : "regulation_reference",
+      "mention"          : "تحدد اللائحة الأماكن البعيدة عن العمران",
+      "target_available" : false
+    }
+  ]
+}

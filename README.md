@@ -20,8 +20,8 @@ Each original resource has one location below. Original filenames and file conte
 | Silver annotations | LL annotations by an LLM | [Folder](data/annotations/) | [ZIP](data/annotations/Silver%20Dataset%20Labor%20Law%20%28annotations%20by%20LLM%29.zip?raw=true) |
 | CSL AMR graphs | AMR-based semantic graphs for CSL | [JSON](data/amr_graphs/CSL_AMR_graphs_v5.json) | [JSON](data/amr_graphs/CSL_AMR_graphs_v5.json?raw=true) |
 | LL AMR graphs | AMR-based semantic graphs for the covered LL articles | [JSON](data/amr_graphs/LL_AMR_graphs_v5.json) | [JSON](data/amr_graphs/LL_AMR_graphs_v5.json?raw=true) |
-| Gold question–answer data | Complete CSV; 275 question–answer rows | [CSV](data/question_answer_data/gold_qa_COMPLETE.csv) | [CSV](data/question_answer_data/gold_qa_COMPLETE.csv?raw=true) |
-| Silver question–answer data | Complete CSV; 1,105 question–answer rows | [CSV](data/question_answer_data/silver_qa_COMPLETE.csv) | [CSV](data/question_answer_data/silver_qa_COMPLETE.csv?raw=true) |
+| Gold question–answer data | Complete CSV, 275 question–answer rows | [CSV](data/question_answer_data/gold_qa_COMPLETE.csv) | [CSV](data/question_answer_data/gold_qa_COMPLETE.csv?raw=true) |
+| Silver question–answer data | Complete CSV, 1,105 question–answer rows | [CSV](data/question_answer_data/silver_qa_COMPLETE.csv) | [CSV](data/question_answer_data/silver_qa_COMPLETE.csv?raw=true) |
 | Legal-review workbook | Lawyer comments and answer-generation training data | [Folder](data/legal_review/) | [XLSX](data/legal_review/Lawyer%20comments-%20training%20data%20of%20answer%20generation.xlsx?raw=true) |
 | Question-generation prompt | Original prompt document used to create legal questions | [Folder](prompts/) | [DOCX](prompts/The%20Prompt%20Used%20to%20Create%20Legal%20Questions.docx?raw=true) |
 | Expert lawyer guide | Arabic guide for the Saudi legal representation project | [PDF](documentation/دليل_المحامي_الخبير_لمشروع_تمثيل_القانون_السعودي.pdf) | [PDF](documentation/دليل_المحامي_الخبير_لمشروع_تمثيل_القانون_السعودي.pdf?raw=true) |

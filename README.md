@@ -8,7 +8,7 @@ Research resources for selected Saudi laws, developed for the thesis *Developing
 
 The study covers the complete Civil Service Law (CSL), with 43 articles, and the first eight chapters of the Labor Law (LL), with 148 articles. Its resources include annotated datasets, AMR-based legal semantic graphs, and Arabic question–answer data.
 
-The Gold and Silver labels reflect different levels of direct human supervision during resource construction. The Gold annotation archive contains expert annotations for CSL. The Silver annotation archive contains LLM annotations for LL; the two archives do not represent the same annotation or review process.
+The Gold and Silver labels reflect different levels of direct human supervision during resource construction. The Gold annotation archive contains expert annotations for CSL. The Silver annotation archive contains LLM annotations for LL, the two archives do not represent the same annotation or review process.
 
 ## Resource catalog
 
